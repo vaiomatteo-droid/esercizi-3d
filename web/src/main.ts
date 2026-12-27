@@ -84,7 +84,7 @@ async function open() {
   mistake = null
   wrong = false
   $('forms').hidden = !next.mistakes.length
-  document.title = `${next.name} · TalktoFit 3D Exercises`
+  document.title = `${next.name} · Esercizi 3D`
   $('name').textContent = next.name
   $('muscles').replaceChildren(...next.muscles.map((m, i) => chip(m.name, () => pickMuscle(muscle === i + 1 ? 0 : i + 1))))
   $('mistakes').replaceChildren(...next.mistakes.map((m) => chip(m.label, () => (mistake?.id === m.id && wrong ? show(null, false) : show(m, true)))))

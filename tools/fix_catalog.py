@@ -1,0 +1,381 @@
+"""Corrects names, labels and doubled muscles in data/catalog.json. The ids stay as they are, so links keep working.
+
+Run after motions/build.py, which writes the catalogue again:  python3 tools/fix_catalog.py
+Names: singular, hyphenated, 'Triceps' and 'Bent-Over Row' as in the NSCA technique manual, IWF names for the Olympic lifts.
+"""
+import json, re, struct
+from pathlib import Path
+
+DATA = Path(__file__).resolve().parent.parent / 'data'
+NAMES = dict(line.split('=', 1) for line in """
+barbell-squat=Barbell Back Squat
+pause-squat=Barbell Pause Squat
+front-squat=Barbell Front Squat
+barbell-banded-back-squat=Banded Barbell Back Squat
+barbell-box-squats=Barbell Box Squat
+bodyweight-squat-to-stand=Squat-to-Stand
+dumbbell-front-squat-tempo=Tempo Dumbbell Front Squat
+heel-elevated-dumbbell-front-squat=Heels-Elevated Dumbbell Front Squat
+goblet-squat-prying-hold=Prying Goblet Squat Hold
+zercher-squat=Zercher Squat
+alternating-barbell-forward-lunges=Alternating Barbell Forward Lunge
+dumbbell-alternating-forward-lunge=Alternating Dumbbell Forward Lunge
+bodyweight-alternating-reverse-lunges=Alternating Bodyweight Reverse Lunge
+dumbbell-goblet-alternating-curtsy-lunge=Alternating Dumbbell Goblet Curtsy Lunge
+kettlebell-alternating-curtsy-lunge=Alternating Kettlebell Curtsy Lunge
+dumbbell-walking-lunges=Dumbbell Walking Lunge
+kettlebell-walking-lunges=Kettlebell Walking Lunge
+kettlebell-assisted-bulgarian-split-squat=Assisted Kettlebell Bulgarian Split Squat
+dumbbell-step-up-low=Dumbbell Step-Up (Low Box)
+dumbbell-step-up-high=Dumbbell Step-Up (High Box)
+barbell-step-up-knee-drive=Barbell Step-Up with Knee Drive
+barbell-front-rack-step-up-knee-drive=Barbell Front-Rack Step-Up with Knee Drive
+bodyweight-alternating-lateral-lunge=Alternating Bodyweight Lateral Lunge
+machine-leg-press=45-Degree Leg Press
+machine-45-degree-single-leg-press=Single-Leg 45-Degree Leg Press
+machine-horizontal-leg-press=Horizontal Leg Press
+single-leg-press=Single-Leg Horizontal Leg Press
+pendulum-squat-v-squat=Pendulum Squat
+machine-goblet-sissy-squat=Goblet Sissy Squat (Machine)
+machine-plate-loaded-leg-extension=Plate-Loaded Leg Extension
+machine-leg-extension=Leg Extension
+hamstring-curl=Standing Single-Leg Curl
+dumbbell-leg-curl=Lying Dumbbell Leg Curl
+band-leg-curl=Lying Band Leg Curl
+cable-single-leg-laying-leg-curl=Lying Single-Leg Cable Leg Curl
+eccentric-nordic-assisted=Assisted Eccentric Nordic Hamstring Curl
+towel-slide-leg-curl=Sliding Leg Curl (Towel)
+barbell-stiff-leg-deadlifts=Barbell Stiff-Leg Deadlift
+dumbbell-stiff-leg-deadlift=Dumbbell Stiff-Leg Deadlift
+hip-hinge-speed-romanian-deadlift=Speed Romanian Deadlift
+dumbbell-cross-body-romanian-deadlift=Cross-Body Dumbbell Romanian Deadlift
+single-legged-romanian-deadlifts=Bodyweight Single-Leg Romanian Deadlift
+single-leg-dumbbell-romanian-deadlift-deficit=Deficit Single-Leg Dumbbell Romanian Deadlift
+barbell-spinal-jefferson-curl=Barbell Jefferson Curl
+bodyweight-spinal-jefferson-curl=Bodyweight Jefferson Curl
+dumbbell-spinal-jefferson-curl=Dumbbell Jefferson Curl
+kettlebell-spinal-jefferson-curl=Kettlebell Jefferson Curl
+good-mornings=Barbell Good Morning
+romanian-deadlift-hamstring-sweeps=Hamstring Sweep
+dumbbell-farmer-carry=Dumbbell Farmer's Carry
+kettlebell-farmers-carry=Kettlebell Farmer's Carry
+cable-pull-through=Cable Pull-Through
+band-pull-through=Band Pull-Through
+lever-romanian-deadlift-plate-loaded=Plate-Loaded Machine Romanian Deadlift
+single-leg-glute-bridge=Single-Leg Glute Bridge
+dumbbell-single-leg-hip-thrust=Single-Leg Dumbbell Hip Thrust
+dumbbell-heels-elevated-hip-thrust=Heels-Elevated Dumbbell Hip Thrust
+dumbbell-figure-four-heels-elevated-hip-thrust=Heels-Elevated Figure-Four Dumbbell Hip Thrust
+dumbbell-feet-elevated-glute-bridge=Feet-Elevated Dumbbell Glute Bridge
+single-leg-slider-leg-curl=Single-Leg Slider Leg Curl
+machine-45-degree-back-extension=45-Degree Back Extension
+b-stance-back-extension=B-Stance Back Extension
+roman-chair-45-degree-side-bend=45-Degree Side Bend (Roman Chair)
+supermans=Superman
+bodyweight-hip-abduction=Side-Lying Hip Abduction
+band-hip-abduction=Standing Band Hip Abduction
+standing-cable-hip-abduction=Standing Cable Hip Abduction (Supported)
+cable-hip-abduction=Standing Cable Hip Abduction
+cable-kickback=Cable Glute Kickback
+cable-bench-straight-leg-kickback=Straight-Leg Cable Glute Kickback on Bench
+glute-kickback-machine=Machine Glute Kickback
+fire-hydrants=Fire Hydrant
+quadruped-bent-knee-hip-extension=Quadruped Bent-Knee Hip Extension
+hip-circles=Standing Hip Circle
+slider-adductor-slide=Slider Lateral Lunge
+banded-monster-walk=Banded Monster Walk
+dumbbell-single-leg-calf-raise=Single-Leg Dumbbell Calf Raise
+eccentric-calf-lowers=Eccentric Heel Drop
+standing-calf-raise-machine=Machine Standing Calf Raise
+standing-calf-raise-machine-shrug=Shrug on Standing Calf Raise Machine
+bent-knee-soleus-raise=Bent-Knee Calf Raise
+bodyweight-donkey-calf-raise=Donkey Calf Raise
+seated-calf-raise=Seated Dumbbell Calf Raise
+banded-eccentric-tibialis-raise=Eccentric Band Dorsiflexion
+barbell-close-grip-bench-press=Close-Grip Barbell Bench Press
+barbell-incline-bench-press=Incline Barbell Bench Press
+barbell-high-incline-bench-press=High-Incline Barbell Bench Press
+smith-machine-close-grip-bench-press=Smith Machine Close-Grip Bench Press
+dumbbell-incline-bench-press=Incline Dumbbell Bench Press
+dumbbell-decline-bench-press=Decline Dumbbell Bench Press
+dumbbell-neutral-high-incline-bench-press=Neutral-Grip High-Incline Dumbbell Bench Press
+floor-press=Dumbbell Floor Press
+dumbbell-single-arm-chest-press=Single-Arm Dumbbell Bench Press
+kettlebell-incline-bench-press=Incline Kettlebell Bench Press
+dumbbell-chest-fly=Flat Dumbbell Fly
+dumbbell-incline-chest-fly=Incline Dumbbell Fly
+dumbbell-decline-chest-fly=Decline Dumbbell Fly
+cable-bench-chest-fly=Flat Bench Cable Fly
+cable-bench-press=Flat Bench Cable Press
+cable-incline-bench-press=Incline Bench Cable Press
+cable-decline-bench-press=Decline Bench Cable Press
+front-raise-and-pullover=Front Raise and Pullover
+barbell-skullcrusher=Barbell Skull Crusher
+ez-bar-skullcrusher=EZ-Bar Skull Crusher
+dumbbell-skullcrusher=Dumbbell Skull Crusher
+dumbbell-decline-skullcrusher=Decline Dumbbell Skull Crusher
+push-up=Push-Up
+bodyweight-knee-push-ups=Knee Push-Up
+diamond-push-ups=Diamond Push-Up
+incline-push-up=Incline Push-Up
+bodyweight-elevated-push-up=Incline Push-Up (Low Box)
+close-grip-incline-push-up=Close-Grip Incline Push-Up
+wide-incline-push-up=Wide-Grip Incline Push-Up
+wide-push-up=Wide-Grip Push-Up
+decline-push-up=Decline Push-Up
+stability-ball-feet-elevated-push-up=Feet-Elevated Stability Ball Push-Up
+dumbbell-close-grip-push-up=Close-Grip Dumbbell Push-Up
+plyometric-kettlebell-push-up=Plyometric Kettlebell Push-Up
+reverse-grip-incline-push-up=Reverse-Grip Incline Push-Up
+incline-push-up-depth-jump=Incline Plyometric Push-Up
+parallel-bar-dips=Parallel Bar Dip
+bench-dips=Bench Dip
+machine-dips=Machine Dip
+lever-incline-single-arm-chest-press=Single-Arm Incline Machine Chest Press
+lever-lying-chest-press-plate-loaded=Plate-Loaded Lying Chest Press
+cable-standing-single-arm-chest-press=Standing Single-Arm Cable Chest Press
+barbell-overhead-press=Standing Barbell Overhead Press
+seated-barbell-military-press=Seated Barbell Overhead Press
+dumbbell-seated-overhead-press=Seated Dumbbell Overhead Press
+standing-neutral-grip-dumbbell-overhead-press=Standing Neutral-Grip Dumbbell Overhead Press
+dumbbell-single-arm-neutral-overhead-press=Single-Arm Neutral-Grip Dumbbell Overhead Press
+standing-alternating-dumbbell-overhead-press=Alternating Dumbbell Overhead Press
+two-arm-kettlebell-military-press=Double Kettlebell Overhead Press
+kettlebell-seated-overhead-press=Seated Kettlebell Overhead Press
+single-arm-kettlebell-military-press-to-side=Single-Arm Kettlebell Military Press to the Side
+selectorized-overhead-press-machine=Machine Overhead Press
+machine-plate-loaded-front-military-press=Plate-Loaded Overhead Press
+dumbbell-seated-lateral-raises=Seated Dumbbell Lateral Raise
+dumbbell-seated-full-lateral-raise=Seated Dumbbell Full-Range Lateral Raise
+band-single-arm-lateral-raise=Single-Arm Band Lateral Raise
+cable-low-single-arm-lateral-raise=Single-Arm Low-Pulley Cable Lateral Raise
+leaning-single-arm-dumbbell-lateral-raise=Leaning Single-Arm Dumbbell Lateral Raise
+lying-single-arm-lateral-raise=Side-Lying Single-Arm Dumbbell Lateral Raise
+dumbbell-lying-single-arm-rear-lateral-raise=Side-Lying Single-Arm Dumbbell Rear Delt Raise
+single-arm-incline-lateral-raise=Single-Arm Incline Dumbbell Lateral Raise
+dumbbell-incline-front-raise=Incline Dumbbell Front Raise
+dumbbell-laying-reverse-fly=Chest-Supported Dumbbell Reverse Fly
+dumbbell-rear-delt-fly=Bent-Over Dumbbell Rear Delt Fly
+dumbbell-seated-rear-delt-fly=Seated Bent-Over Dumbbell Rear Delt Fly
+cable-crossover-rear-delt-fly=Cable Rear Delt Fly
+prone-y-t-raises=Prone Y-T Raise
+anti-gravity-press=Anti-Gravity Press
+dumbbell-single-arm-upright-row=Single-Arm Dumbbell Upright Row
+smith-machine-standing-shrugs=Smith Machine Shrug
+dumbbell-seated-shrug=Seated Dumbbell Shrug
+barbell-behind-the-back-30-degree-shrug=Behind-the-Back Barbell Shrug (30-Degree)
+cable-30-degree-shrug=Cable Shrug (30-Degree)
+band-external-rotation=Band Shoulder External Rotation
+cable-external-rotation=Cable Shoulder External Rotation
+band-internal-rotation-endurance-test=Band Shoulder Internal Rotation Endurance Test
+overhead-hold-with-load=Barbell Overhead Hold
+smith-machine-single-arm-shoulder-press-seated-side-on=Seated Single-Arm Smith Machine Shoulder Press (Side-On)
+broomstick-pass-throughs=Dowel Shoulder Pass-Through
+band-shoulder-dislocates=Band Shoulder Pass-Through
+arm-circles-front-back=Arm Circles (Forward and Backward)
+dumbbell-standing-single-arm-curl=Single-Arm Dumbbell Curl
+dumbbell-standing-single-arm-hammer-curl=Single-Arm Dumbbell Hammer Curl
+alternating-hammer-curl=Alternating Dumbbell Hammer Curl
+cross-body-hammer-curl=Cross-Body Dumbbell Hammer Curl
+reverse-grip-barbell-curl=Barbell Reverse Curl
+backpack-curls=Backpack Curl
+cable-bar-curl=Cable Curl (Straight Bar)
+cable-bar-reverse-grip-curl=Cable Reverse Curl (Straight Bar)
+bayesian-curl=Bayesian Cable Curl
+dumbbell-incline-curl=Incline Dumbbell Curl
+dumbbell-incline-hammer-curl=Incline Dumbbell Hammer Curl
+dumbbell-concentration-curl=Dumbbell Concentration Curl
+ez-bar-preacher-curl=EZ-Bar Preacher Curl
+ez-bar-reverse-preacher-curl=EZ-Bar Reverse Preacher Curl
+ez-bar-upright-row=EZ-Bar Upright Row
+dumbbell-single-arm-incline-bench-preacher-curl=Single-Arm Dumbbell Preacher Curl on Incline Bench
+towel-isometric-curls=Isometric Towel Curl
+cable-bar-pushdown=Triceps Pushdown (Straight Bar)
+reverse-grip-tricep-pushdown=Reverse-Grip Triceps Pushdown
+cable-rope-pushdown=Triceps Pushdown (Rope)
+machine-cable-v-bar-push-downs=Triceps Pushdown (V-Bar)
+cable-single-arm-rope-pushdown=Single-Arm Triceps Pushdown (Rope)
+cross-body-cable-tricep-extension=Cross-Body Cable Triceps Extension
+cable-rope-overhead-tricep-extension=Cable Overhead Triceps Extension (Rope)
+cable-overhead-straight-bar-extensions=Cable Overhead Triceps Extension (Straight Bar)
+cable-overhead-tricep-press=Low-Pulley Cable Overhead Triceps Extension (Rope)
+single-arm-overhead-cable-extension=Single-Arm Cable Overhead Triceps Extension
+single-arm-tricep-extension=Single-Arm Dumbbell Overhead Triceps Extension
+dumbbell-seated-overhead-tricep-extension=Seated Dumbbell Overhead Triceps Extension
+dumbbell-tricep-kickback=Dumbbell Triceps Kickback
+band-tricep-kickbacks=Band Triceps Kickback
+cable-tricep-kickback=Cable Triceps Kickback
+machine-tricep-extension=Machine Triceps Extension
+loaded-wrist-flexor-eccentric=Eccentric Wrist Curl
+loaded-wrist-extensor-eccentric=Eccentric Wrist Extension
+controlled-forearm-pronation-supination=Forearm Pronation and Supination
+barbell-bent-over-row=Barbell Bent-Over Row
+barbell-bent-over-row-overhand=Wide-Grip Barbell Bent-Over Row
+underhand-barbell-row=Underhand-Grip Barbell Bent-Over Row
+dumbbell-row-bilateral=Dumbbell Bent-Over Row
+kettlebell-row=Kettlebell Bent-Over Row
+backpack-row=Backpack Bent-Over Row
+band-row=Band Bent-Over Row
+dumbbell-single-arm-row=Single-Arm Dumbbell Row
+kettlebell-single-arm-row=Single-Arm Kettlebell Row
+dumbbell-row-unilateral=Staggered-Stance Single-Arm Dumbbell Row
+kettlebell-row-single=Staggered-Stance Single-Arm Kettlebell Row
+landmine-t-bar-rows=Landmine T-Bar Row
+dumbbell-incline-row-elbows-in=Chest-Supported Dumbbell Row (Elbows In)
+machine-plate-loaded-t-bar-row=Plate-Loaded T-Bar Row
+towel-doorframe-row=Doorframe Row (Towel)
+kettlebell-renegade-rows=Kettlebell Renegade Row
+machine-seated-cable-row=Seated Cable Row
+straight-bar-bench-mid-row=Seated Cable Row (Straight Bar)
+cable-supinating-row=Seated Supinating Cable Row
+cable-seated-single-arm-row=Seated Single-Arm Cable Row
+cable-single-arm-underhand-grip-row=Seated Single-Arm Cable Row (Underhand Grip)
+cable-row-bar-standing-row=Standing Cable Row (Straight Bar)
+cable-single-arm-neutral-grip-row=Standing Single-Arm Cable Row (Neutral Grip)
+cable-single-arm-rear-delt-row=Standing Single-Arm Cable Rear Delt Row
+cable-single-arm-high-row-bench-supported=Bench-Supported Single-Arm Cable High Row
+hammer-strength-single-arm-high-row=Hammer Strength Single-Arm High Row
+hammer-strength-single-arm-iso-lateral-row=Hammer Strength Single-Arm Iso-Lateral Row
+machine-neutral-row=Machine Row (Neutral Grip)
+machine-underhand-row=Machine Row (Underhand Grip)
+cable-rope-face-pulls=Cable Face Pull (Rope)
+cable-bar-face-pull=Cable Face Pull (Straight Bar)
+cable-rope-kneeling-face-pull=Kneeling Cable Face Pull (Rope)
+cable-seated-rope-face-pull=Seated Cable Face Pull (Rope)
+band-high-face-pull=Band Face Pull
+pull-ups=Pull-Up
+chin-ups=Chin-Up
+weighted-pull-ups=Weighted Pull-Up
+band-assisted-pull-up=Band-Assisted Pull-Up
+foot-assisted-pull-up=Foot-Assisted Pull-Up
+machine-assisted-pull-up=Machine-Assisted Pull-Up
+muscle-up=Muscle-Up
+narrow-pulldown=Close-Grip Underhand Lat Pulldown
+band-seated-pulldown=Seated Band Lat Pulldown
+band-kneeling-pulldown=Kneeling Band Lat Pulldown
+machine-pulldown=Plate-Loaded Lat Pulldown
+lever-lateral-wide-pulldown=Plate-Loaded Wide-Grip Lat Pulldown
+straight-arm-lat-pulldown=Straight-Arm Pulldown
+cable-rope-pullover=Cable Pullover (Rope)
+crunches=Crunch
+dumbbell-situp=Dumbbell Sit-Up
+press-sit-up=Barbell Press Sit-Up
+hollow-body-hold=Hollow Body Hold
+lying-straight-leg-raise=Lying Straight-Leg Raise
+bicycle-crunches=Bicycle Crunch
+dead-bug-weighted=Weighted Dead Bug
+dumbbell-decline-crunch-behind-head=Decline Crunch with Dumbbell Behind Head
+bench-dragon-flag=Dragon Flag
+selectorized-torso-rotation-machine=Machine Torso Rotation
+front-plank-on-elbows=Front Plank
+hand-plank=High Plank
+elbow-side-plank=Side Plank
+dumbbell-side-plank=Side Plank with Dumbbell
+side-plank-lateral-raise=Side Plank with Lateral Raise
+hanging-knee-raises=Hanging Knee Raise
+dip-bar-knee-raise=Parallel Bar Knee Raise
+weighted-parallel-bar-straight-leg-raise=Weighted Parallel Bar Straight-Leg Raise
+l-sit-hold-parallel-bars=L-Sit Hold (Parallel Bars)
+cable-wood-chopper=Horizontal Cable Woodchop
+standing-high-to-low-cable-chop=High-to-Low Cable Woodchop
+cable-standing-low-to-high-wood-chopper=Low-to-High Cable Woodchop
+band-wood-chopper=High-to-Low Band Woodchop
+power-clean-no-overhead-press=Power Clean
+barbell-clean-and-press=Clean and Press
+barbell-clean-and-jerk=Clean and Jerk
+barbell-snatch=Snatch
+barbell-power-snatch=Power Snatch
+barbell-muscle-snatch=Muscle Snatch
+single-arm-dumbbell-snatch=Single-Arm Dumbbell Snatch
+dumbbell-single-arm-clean-and-press=Single-Arm Dumbbell Clean and Press
+squat-thrusts=Squat Thrust
+devil-press=Devil's Press
+medicine-ball-throw=Medicine Ball Chest Pass
+jump-squats=Jump Squat
+pogo-hops=Pogo Jump
+single-leg-hop=Single-Leg Hop
+90-90-hip-switches=90/90 Hip Switch
+knee-flexion-extension-range-of-motion=Knee Flexion and Extension Range of Motion
+abdominals-stretch-variation-one=Cobra Stretch
+abdominals-stretch-variation-two=Kneeling Backbend Stretch
+abdominals-stretch-variation-three=Sphinx Stretch
+abdominals-stretch-variation-four=Supine Overhead Abdominal Stretch
+thomas-test-hip-extension=Thomas Test (Hip Extension)
+thoracic-extension-over-foam-roller=Foam Roller Thoracic Extension
+open-book-rotation=Open Book Thoracic Rotation
+cat-camel=Cat-Camel
+frog-rock-backs=Frog Rock-Back
+prone-press-up-spinal-extension=Prone Press-Up
+half-kneeling-hip-flexor-rock=Half-Kneeling Hip Flexor Rock
+knee-to-wall-ankle-dorsiflexion-test=Knee-to-Wall Ankle Dorsiflexion Test
+adductor-groin-stretch=Standing Adductor Stretch
+leg-swings-front-to-back=Leg Swing (Front to Back)
+single-leg-balance=Single-Leg Balance
+single-leg-balance-reach=Single-Leg Balance Reach
+walking-knee-hugs=Walking Knee Hug
+standing-wall-shoulder-opening-stretch=Standing Wall Chest Stretch
+worlds-greatest-stretch=World's Greatest Stretch
+seated-ankle-circles=Seated Ankle Circle
+seated-chin-tuck-neck-retraction=Seated Chin Tuck
+seated-lateral-neck-flexion-hold=Seated Lateral Neck Flexion Hold
+seated-pelvic-tilt-anterior-posterior=Seated Pelvic Tilt (Anterior and Posterior)
+seated-shoulder-rolls-scapular-retraction=Seated Shoulder Roll with Scapular Retraction
+seated-thoracic-extension-chest-opener=Seated Thoracic Extension
+heel-and-toe-walks=Heel and Toe Walk
+hill-climb-repeats=Hill Repeats
+high-knees-running=High Knees
+bounds=Bounding
+single-leg-bound=Single-Leg Bound
+indoor-cycling-spin-bike=Indoor Cycling
+steady-state-ride=Steady-State Cycling
+cycling-warmup=Cycling Warm-Up
+cycling-cooldown=Cycling Cool-Down
+running-cooldown=Running Cool-Down
+steady-state-rowing-machine=Steady-State Rowing
+ski-erg=SkiErg
+sled-push-pull=Sled Push
+suspension-single-arm-row=Suspension Single-Arm Row
+suspension-single-arm-biceps-curl=Suspension Single-Arm Biceps Curl
+suspension-assisted-single-leg-squat=Suspension-Assisted Single-Leg Squat
+suspension-assisted-single-leg-hinge=Suspension-Assisted Single-Leg Hinge
+suspension-assisted-hip-hinge=Suspension-Assisted Hip Hinge
+suspension-assisted-jump-squat=Suspension-Assisted Jump Squat
+suspension-assisted-lateral-lunge=Suspension-Assisted Lateral Lunge
+suspension-assisted-reverse-lunge=Suspension-Assisted Reverse Lunge
+suspension-single-leg-chest-press=Suspension Single-Leg Chest Press
+suspension-single-arm-chest-press=Suspension Single-Arm Chest Press
+suspension-feet-elevated-push-up=Suspension Feet-Elevated Push-Up
+suspension-half-kneeling-hip-flexor-stretch=Suspension Half-Kneeling Hip Flexor Stretch
+""".strip().splitlines())
+NO_TEMPO = {'overhead-hold-with-load', 'hollow-body-hold', 'seated-lateral-neck-flexion-hold'}      # nothing to rush in a static hold
+ONE_LEG = {'single-leg-press', 'machine-45-degree-single-leg-press', 'single-leg-hop', 'timed-side-hop-test', 'suspension-assisted-single-leg-squat'}
+
+def drop_last_group(path):
+    """Takes the last, empty muscle group out of the header of a clip. The size of the header stays the same."""
+    b = path.read_bytes(); start = struct.unpack('<I', b[4:8])[0]; h = json.loads(b[8:start])
+    assert h['counts'][-1] == 0, path
+    h['counts'].pop(); h['colors'].pop(); t = json.dumps(h, separators=(',', ':'), ensure_ascii=False).encode()
+    path.write_bytes(b[:8] + t.ljust(start - 8) + b[start:])
+
+def main():
+    path = DATA / 'catalog.json'; all_ = json.loads(path.read_text()); ids = {e['id'] for e in all_}
+    assert set(NAMES) <= ids, set(NAMES) - ids
+    for e in all_:
+        i = e['id']; e['name'] = NAMES.get(i, e['name']); m = e['muscles']
+        first = next((x for x in m[:-1] if x['name'] == m[-1]['name']), None)
+        if first:
+            first['share'] = max(first['share'], m.pop()['share'])
+            for sex in ('male', 'female'): drop_last_group(DATA / 'clips' / f'{i}-{sex}.bin')
+        assert len({x['name'] for x in m}) == len(m), i
+        if i in NO_TEMPO: e['mistakes'] = [x for x in e['mistakes'] if x['id'] != 'tempo']
+        if i == 'pogo-hops': e['mistakes'] = [x for x in e['mistakes'] if x['id'] != 'stiff']      # stiff legs are the point of a pogo jump
+        for x in e['mistakes']:
+            if x['label'] == 'Shoulders sink to the ears': x['label'] = 'Shoulders creep up to the ears'
+            if x['label'] == 'Elbows bend, it becomes a pushdown': x['label'] = 'Elbows bend (turns into a pushdown)'
+            if x['label'] == 'Knees cave in' and i in ONE_LEG: x['label'] = 'Knee caves in'
+            if x['id'] == 'tempo' and x['label'] == 'Rushing the reps' and (e['set'] == 'q_mobility' or 'stretch' in i or 'monster-walk' in i): x['label'] = 'Moving too fast'
+    names = [e['name'].lower() for e in all_]; twice = {n for n in names if names.count(n) > 1}
+    assert not twice, twice
+    path.write_text(json.dumps(all_, indent=1))
+
+main()

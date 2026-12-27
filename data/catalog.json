@@ -43,7 +43,7 @@
  },
  {
   "id": "barbell-squat",
-  "name": "Barbell Squat",
+  "name": "Barbell Back Squat",
   "muscles": [
    {
     "name": "Quads",
@@ -89,7 +89,7 @@
  },
  {
   "id": "pause-squat",
-  "name": "Pause Squat",
+  "name": "Barbell Pause Squat",
   "muscles": [
    {
     "name": "Quads",
@@ -135,7 +135,7 @@
  },
  {
   "id": "front-squat",
-  "name": "Front Squat",
+  "name": "Barbell Front Squat",
   "muscles": [
    {
     "name": "Quads",
@@ -181,7 +181,7 @@
  },
  {
   "id": "barbell-banded-back-squat",
-  "name": "Barbell Banded Back Squat",
+  "name": "Banded Barbell Back Squat",
   "muscles": [
    {
     "name": "Quads",
@@ -227,7 +227,7 @@
  },
  {
   "id": "barbell-box-squats",
-  "name": "Barbell Box Squats",
+  "name": "Barbell Box Squat",
   "muscles": [
    {
     "name": "Glutes",
@@ -453,7 +453,7 @@
  },
  {
   "id": "bodyweight-squat-to-stand",
-  "name": "Bodyweight Squat to Stand",
+  "name": "Squat-to-Stand",
   "muscles": [
    {
     "name": "Hamstrings",
@@ -629,7 +629,7 @@
  },
  {
   "id": "dumbbell-front-squat-tempo",
-  "name": "Dumbbell Front Squat (Tempo)",
+  "name": "Tempo Dumbbell Front Squat",
   "muscles": [
    {
     "name": "Quads",
@@ -671,7 +671,7 @@
  },
  {
   "id": "heel-elevated-dumbbell-front-squat",
-  "name": "Heel Elevated Dumbbell Front Squat",
+  "name": "Heels-Elevated Dumbbell Front Squat",
   "muscles": [
    {
     "name": "Quads",
@@ -797,7 +797,7 @@
  },
  {
   "id": "goblet-squat-prying-hold",
-  "name": "Goblet Squat Prying Hold",
+  "name": "Prying Goblet Squat Hold",
   "muscles": [
    {
     "name": "Adductors",
@@ -1279,7 +1279,7 @@
  },
  {
   "id": "alternating-barbell-forward-lunges",
-  "name": "Alternating Barbell Forward Lunges",
+  "name": "Alternating Barbell Forward Lunge",
   "muscles": [
    {
     "name": "Quads",
@@ -1371,7 +1371,7 @@
  },
  {
   "id": "dumbbell-alternating-forward-lunge",
-  "name": "Dumbbell Alternating Forward Lunge",
+  "name": "Alternating Dumbbell Forward Lunge",
   "muscles": [
    {
     "name": "Quads",
@@ -1613,7 +1613,7 @@
  },
  {
   "id": "bodyweight-alternating-reverse-lunges",
-  "name": "Bodyweight Alternating Reverse Lunges",
+  "name": "Alternating Bodyweight Reverse Lunge",
   "muscles": [
    {
     "name": "Quads",
@@ -1805,7 +1805,7 @@
  },
  {
   "id": "dumbbell-goblet-alternating-curtsy-lunge",
-  "name": "Dumbbell Goblet Alternating Curtsy Lunge",
+  "name": "Alternating Dumbbell Goblet Curtsy Lunge",
   "muscles": [
    {
     "name": "Glutes",
@@ -1847,7 +1847,7 @@
  },
  {
   "id": "kettlebell-alternating-curtsy-lunge",
-  "name": "Kettlebell Alternating Curtsy Lunge",
+  "name": "Alternating Kettlebell Curtsy Lunge",
   "muscles": [
    {
     "name": "Glutes",
@@ -1981,7 +1981,7 @@
  },
  {
   "id": "dumbbell-walking-lunges",
-  "name": "Dumbbell Walking Lunges",
+  "name": "Dumbbell Walking Lunge",
   "muscles": [
    {
     "name": "Quads",
@@ -2031,7 +2031,7 @@
  },
  {
   "id": "kettlebell-walking-lunges",
-  "name": "Kettlebell Walking Lunges",
+  "name": "Kettlebell Walking Lunge",
   "muscles": [
    {
     "name": "Quads",
@@ -2515,7 +2515,7 @@
  },
  {
   "id": "kettlebell-assisted-bulgarian-split-squat",
-  "name": "Kettlebell Assisted Bulgarian Split Squat",
+  "name": "Assisted Kettlebell Bulgarian Split Squat",
   "muscles": [
    {
     "name": "Quads",
@@ -2657,7 +2657,7 @@
  },
  {
   "id": "dumbbell-step-up-low",
-  "name": "Dumbbell Step-Up (Low)",
+  "name": "Dumbbell Step-Up (Low Box)",
   "muscles": [
    {
     "name": "Quads",
@@ -2703,7 +2703,7 @@
  },
  {
   "id": "dumbbell-step-up-high",
-  "name": "Dumbbell Step-Up High",
+  "name": "Dumbbell Step-Up (High Box)",
   "muscles": [
    {
     "name": "Quads",
@@ -2799,7 +2799,7 @@
  },
  {
   "id": "barbell-step-up-knee-drive",
-  "name": "Barbell Step Up Knee Drive",
+  "name": "Barbell Step-Up with Knee Drive",
   "muscles": [
    {
     "name": "Quads",
@@ -2849,7 +2849,7 @@
  },
  {
   "id": "barbell-front-rack-step-up-knee-drive",
-  "name": "Barbell Front Rack Step Up Knee Drive",
+  "name": "Barbell Front-Rack Step-Up with Knee Drive",
   "muscles": [
    {
     "name": "Quads",
@@ -3071,7 +3071,7 @@
  },
  {
   "id": "bodyweight-alternating-lateral-lunge",
-  "name": "Bodyweight Alternating Lateral Lunge",
+  "name": "Alternating Bodyweight Lateral Lunge",
   "muscles": [
    {
     "name": "Adductors",
@@ -3239,7 +3239,7 @@
  },
  {
   "id": "machine-leg-press",
-  "name": "Machine Leg Press",
+  "name": "45-Degree Leg Press",
   "muscles": [
    {
     "name": "Quads",
@@ -3276,7 +3276,7 @@
  },
  {
   "id": "machine-45-degree-single-leg-press",
-  "name": "Machine 45 Degree Single Leg Press",
+  "name": "Single-Leg 45-Degree Leg Press",
   "muscles": [
    {
     "name": "Quads",
@@ -3298,7 +3298,7 @@
   "mistakes": [
    {
     "id": "knees",
-    "label": "Knees cave in",
+    "label": "Knee caves in",
     "region": "knees"
    },
    {
@@ -3313,7 +3313,7 @@
  },
  {
   "id": "machine-horizontal-leg-press",
-  "name": "Machine Horizontal Leg Press",
+  "name": "Horizontal Leg Press",
   "muscles": [
    {
     "name": "Quads",
@@ -3350,7 +3350,7 @@
  },
  {
   "id": "single-leg-press",
-  "name": "Single-Leg Press",
+  "name": "Single-Leg Horizontal Leg Press",
   "muscles": [
    {
     "name": "Quads",
@@ -3372,7 +3372,7 @@
   "mistakes": [
    {
     "id": "knees",
-    "label": "Knees cave in",
+    "label": "Knee caves in",
     "region": "knees"
    },
    {
@@ -3488,7 +3488,7 @@
  },
  {
   "id": "pendulum-squat-v-squat",
-  "name": "Pendulum Squat / V-Squat",
+  "name": "Pendulum Squat",
   "muscles": [
    {
     "name": "Quads",
@@ -3564,7 +3564,7 @@
  },
  {
   "id": "machine-goblet-sissy-squat",
-  "name": "Machine Goblet Sissy Squat",
+  "name": "Goblet Sissy Squat (Machine)",
   "muscles": [
    {
     "name": "Quads",
@@ -3602,7 +3602,7 @@
  },
  {
   "id": "machine-leg-extension",
-  "name": "Machine Leg Extension",
+  "name": "Leg Extension",
   "muscles": [
    {
     "name": "Quads",
@@ -3632,7 +3632,7 @@
  },
  {
   "id": "machine-plate-loaded-leg-extension",
-  "name": "Machine Plate Loaded Leg Extension",
+  "name": "Plate-Loaded Leg Extension",
   "muscles": [
    {
     "name": "Quads",
@@ -3734,7 +3734,7 @@
  },
  {
   "id": "hamstring-curl",
-  "name": "Hamstring Curl",
+  "name": "Standing Single-Leg Curl",
   "muscles": [
    {
     "name": "Hamstrings",
@@ -3768,7 +3768,7 @@
  },
  {
   "id": "dumbbell-leg-curl",
-  "name": "Dumbbell Leg Curl",
+  "name": "Lying Dumbbell Leg Curl",
   "muscles": [
    {
     "name": "Hamstrings",
@@ -3806,7 +3806,7 @@
  },
  {
   "id": "band-leg-curl",
-  "name": "Band Leg Curl",
+  "name": "Lying Band Leg Curl",
   "muscles": [
    {
     "name": "Hamstrings",
@@ -3844,7 +3844,7 @@
  },
  {
   "id": "cable-single-leg-laying-leg-curl",
-  "name": "Cable Single Leg Laying Leg Curl",
+  "name": "Lying Single-Leg Cable Leg Curl",
   "muscles": [
    {
     "name": "Hamstrings",
@@ -3919,7 +3919,7 @@
  },
  {
   "id": "eccentric-nordic-assisted",
-  "name": "Eccentric Nordic Assisted",
+  "name": "Assisted Eccentric Nordic Hamstring Curl",
   "muscles": [
    {
     "name": "Hamstrings",
@@ -3956,7 +3956,7 @@
  },
  {
   "id": "towel-slide-leg-curl",
-  "name": "Towel Slide Leg Curl",
+  "name": "Sliding Leg Curl (Towel)",
   "muscles": [
    {
     "name": "Hamstrings",
@@ -4335,7 +4335,7 @@
  },
  {
   "id": "barbell-stiff-leg-deadlifts",
-  "name": "Barbell Stiff Leg Deadlifts",
+  "name": "Barbell Stiff-Leg Deadlift",
   "muscles": [
    {
     "name": "Hamstrings",
@@ -4385,7 +4385,7 @@
  },
  {
   "id": "hip-hinge-speed-romanian-deadlift",
-  "name": "Hip Hinge Speed Romanian Deadlift",
+  "name": "Speed Romanian Deadlift",
   "muscles": [
    {
     "name": "Hamstrings",
@@ -4527,7 +4527,7 @@
  },
  {
   "id": "dumbbell-stiff-leg-deadlift",
-  "name": "Dumbbell Stiff Leg Deadlift",
+  "name": "Dumbbell Stiff-Leg Deadlift",
   "muscles": [
    {
     "name": "Hamstrings",
@@ -4781,7 +4781,7 @@
  },
  {
   "id": "dumbbell-cross-body-romanian-deadlift",
-  "name": "Dumbbell Cross Body Romanian Deadlift",
+  "name": "Cross-Body Dumbbell Romanian Deadlift",
   "muscles": [
    {
     "name": "Hamstrings",
@@ -4885,7 +4885,7 @@
  },
  {
   "id": "single-legged-romanian-deadlifts",
-  "name": "Single Legged Romanian Deadlifts",
+  "name": "Bodyweight Single-Leg Romanian Deadlift",
   "muscles": [
    {
     "name": "Hamstrings",
@@ -4993,7 +4993,7 @@
  },
  {
   "id": "single-leg-dumbbell-romanian-deadlift-deficit",
-  "name": "Single-Leg Dumbbell Romanian Deadlift (Deficit)",
+  "name": "Deficit Single-Leg Dumbbell Romanian Deadlift",
   "muscles": [
    {
     "name": "Hamstrings",
@@ -5047,7 +5047,7 @@
  },
  {
   "id": "barbell-spinal-jefferson-curl",
-  "name": "Barbell Spinal Jefferson Curl",
+  "name": "Barbell Jefferson Curl",
   "muscles": [
    {
     "name": "Lower Back",
@@ -5089,7 +5089,7 @@
  },
  {
   "id": "bodyweight-spinal-jefferson-curl",
-  "name": "Bodyweight Spinal Jefferson Curl",
+  "name": "Bodyweight Jefferson Curl",
   "muscles": [
    {
     "name": "Lower Back",
@@ -5131,7 +5131,7 @@
  },
  {
   "id": "dumbbell-spinal-jefferson-curl",
-  "name": "Dumbbell Spinal Jefferson Curl",
+  "name": "Dumbbell Jefferson Curl",
   "muscles": [
    {
     "name": "Lower Back",
@@ -5173,7 +5173,7 @@
  },
  {
   "id": "kettlebell-spinal-jefferson-curl",
-  "name": "Kettlebell Spinal Jefferson Curl",
+  "name": "Kettlebell Jefferson Curl",
   "muscles": [
    {
     "name": "Lower Back",
@@ -5215,7 +5215,7 @@
  },
  {
   "id": "good-mornings",
-  "name": "Good Mornings",
+  "name": "Barbell Good Morning",
   "muscles": [
    {
     "name": "Hamstrings",
@@ -5429,7 +5429,7 @@
  },
  {
   "id": "romanian-deadlift-hamstring-sweeps",
-  "name": "Romanian Deadlift Hamstring Sweeps",
+  "name": "Hamstring Sweep",
   "muscles": [
    {
     "name": "Hamstrings",
@@ -5617,7 +5617,7 @@
  },
  {
   "id": "dumbbell-farmer-carry",
-  "name": "Dumbbell Farmer Carry",
+  "name": "Dumbbell Farmer's Carry",
   "muscles": [
    {
     "name": "Forearms",
@@ -5663,7 +5663,7 @@
  },
  {
   "id": "kettlebell-farmers-carry",
-  "name": "Kettlebell Farmers Carry",
+  "name": "Kettlebell Farmer's Carry",
   "muscles": [
    {
     "name": "Forearms",
@@ -5839,7 +5839,7 @@
  },
  {
   "id": "cable-pull-through",
-  "name": "Cable Pull Through",
+  "name": "Cable Pull-Through",
   "muscles": [
    {
     "name": "Glutes",
@@ -5877,7 +5877,7 @@
  },
  {
   "id": "band-pull-through",
-  "name": "Band Pull Through",
+  "name": "Band Pull-Through",
   "muscles": [
    {
     "name": "Glutes",
@@ -5915,7 +5915,7 @@
  },
  {
   "id": "lever-romanian-deadlift-plate-loaded",
-  "name": "Lever Romanian Deadlift Plate Loaded",
+  "name": "Plate-Loaded Machine Romanian Deadlift",
   "muscles": [
    {
     "name": "Hamstrings",
@@ -6133,7 +6133,7 @@
  },
  {
   "id": "single-leg-glute-bridge",
-  "name": "Single Leg Glute Bridge",
+  "name": "Single-Leg Glute Bridge",
   "muscles": [
    {
     "name": "Glutes",
@@ -6297,7 +6297,7 @@
  },
  {
   "id": "dumbbell-single-leg-hip-thrust",
-  "name": "Dumbbell Single Leg Hip Thrust",
+  "name": "Single-Leg Dumbbell Hip Thrust",
   "muscles": [
    {
     "name": "Glutes",
@@ -6377,7 +6377,7 @@
  },
  {
   "id": "dumbbell-heels-elevated-hip-thrust",
-  "name": "Dumbbell Heels Elevated Hip Thrust",
+  "name": "Heels-Elevated Dumbbell Hip Thrust",
   "muscles": [
    {
     "name": "Glutes",
@@ -6411,7 +6411,7 @@
  },
  {
   "id": "dumbbell-figure-four-heels-elevated-hip-thrust",
-  "name": "Dumbbell Figure Four Heels Elevated Hip Thrust",
+  "name": "Heels-Elevated Figure-Four Dumbbell Hip Thrust",
   "muscles": [
    {
     "name": "Glutes",
@@ -6449,7 +6449,7 @@
  },
  {
   "id": "dumbbell-feet-elevated-glute-bridge",
-  "name": "Dumbbell Feet Elevated Glute Bridge",
+  "name": "Feet-Elevated Dumbbell Glute Bridge",
   "muscles": [
    {
     "name": "Glutes",
@@ -6613,7 +6613,7 @@
  },
  {
   "id": "machine-45-degree-back-extension",
-  "name": "Machine 45 Degree Back Extension",
+  "name": "45-Degree Back Extension",
   "muscles": [
    {
     "name": "Lower Back",
@@ -6689,7 +6689,7 @@
  },
  {
   "id": "b-stance-back-extension",
-  "name": "B-stance Back Extension",
+  "name": "B-Stance Back Extension",
   "muscles": [
    {
     "name": "Glutes",
@@ -6841,7 +6841,7 @@
  },
  {
   "id": "roman-chair-45-degree-side-bend",
-  "name": "Roman Chair 45 Degree Side Bend",
+  "name": "45-Degree Side Bend (Roman Chair)",
   "muscles": [
    {
     "name": "Obliques",
@@ -6874,7 +6874,7 @@
  },
  {
   "id": "supermans",
-  "name": "Supermans",
+  "name": "Superman",
   "muscles": [
    {
     "name": "Lower Back",
@@ -7000,7 +7000,7 @@
  },
  {
   "id": "bodyweight-hip-abduction",
-  "name": "Bodyweight Hip Abduction",
+  "name": "Side-Lying Hip Abduction",
   "muscles": [
    {
     "name": "Abductors",
@@ -7034,7 +7034,7 @@
  },
  {
   "id": "band-hip-abduction",
-  "name": "Band Hip Abduction",
+  "name": "Standing Band Hip Abduction",
   "muscles": [
    {
     "name": "Abductors",
@@ -7068,40 +7068,6 @@
  },
  {
   "id": "cable-hip-abduction",
-  "name": "Cable Hip Abduction",
-  "muscles": [
-   {
-    "name": "Abductors",
-    "share": 1.0
-   },
-   {
-    "name": "Glutes",
-    "share": 0.7
-   }
-  ],
-  "mistakes": [
-   {
-    "id": "side",
-    "label": "Body leans away",
-    "region": "torso"
-   },
-   {
-    "id": "slouch",
-    "label": "Upper back slouches",
-    "region": "back"
-   },
-   {
-    "id": "tempo",
-    "label": "Rushing the reps",
-    "region": "torso"
-   }
-  ],
-  "frames": 90,
-  "fps": 30,
-  "set": "e_glutes"
- },
- {
-  "id": "standing-cable-hip-abduction",
   "name": "Standing Cable Hip Abduction",
   "muscles": [
    {
@@ -7135,8 +7101,42 @@
   "set": "e_glutes"
  },
  {
+  "id": "standing-cable-hip-abduction",
+  "name": "Standing Cable Hip Abduction (Supported)",
+  "muscles": [
+   {
+    "name": "Abductors",
+    "share": 1.0
+   },
+   {
+    "name": "Glutes",
+    "share": 0.7
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "side",
+    "label": "Body leans away",
+    "region": "torso"
+   },
+   {
+    "id": "slouch",
+    "label": "Upper back slouches",
+    "region": "back"
+   },
+   {
+    "id": "tempo",
+    "label": "Rushing the reps",
+    "region": "torso"
+   }
+  ],
+  "frames": 90,
+  "fps": 30,
+  "set": "e_glutes"
+ },
+ {
   "id": "cable-kickback",
-  "name": "Cable Kickback",
+  "name": "Cable Glute Kickback",
   "muscles": [
    {
     "name": "Glutes",
@@ -7170,7 +7170,7 @@
  },
  {
   "id": "cable-bench-straight-leg-kickback",
-  "name": "Cable Bench Straight Leg Kickback",
+  "name": "Straight-Leg Cable Glute Kickback on Bench",
   "muscles": [
    {
     "name": "Glutes",
@@ -7204,7 +7204,7 @@
  },
  {
   "id": "glute-kickback-machine",
-  "name": "Glute Kickback Machine",
+  "name": "Machine Glute Kickback",
   "muscles": [
    {
     "name": "Glutes",
@@ -7238,7 +7238,7 @@
  },
  {
   "id": "fire-hydrants",
-  "name": "Fire Hydrants",
+  "name": "Fire Hydrant",
   "muscles": [
    {
     "name": "Abductors",
@@ -7272,7 +7272,7 @@
  },
  {
   "id": "quadruped-bent-knee-hip-extension",
-  "name": "Quadruped Bent Knee Hip Extension",
+  "name": "Quadruped Bent-Knee Hip Extension",
   "muscles": [
    {
     "name": "Glutes",
@@ -7306,7 +7306,7 @@
  },
  {
   "id": "hip-circles",
-  "name": "Hip Circles",
+  "name": "Standing Hip Circle",
   "muscles": [
    {
     "name": "Abductors",
@@ -7408,7 +7408,7 @@
  },
  {
   "id": "slider-adductor-slide",
-  "name": "Slider Adductor Slide",
+  "name": "Slider Lateral Lunge",
   "muscles": [
    {
     "name": "Adductors",
@@ -7474,7 +7474,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -7544,7 +7544,7 @@
  },
  {
   "id": "dumbbell-single-leg-calf-raise",
-  "name": "Dumbbell Single Leg Calf Raise",
+  "name": "Single-Leg Dumbbell Calf Raise",
   "muscles": [
    {
     "name": "Calves",
@@ -7574,7 +7574,7 @@
  },
  {
   "id": "eccentric-calf-lowers",
-  "name": "Eccentric Calf Lowers",
+  "name": "Eccentric Heel Drop",
   "muscles": [
    {
     "name": "Calves",
@@ -7604,7 +7604,7 @@
  },
  {
   "id": "standing-calf-raise-machine",
-  "name": "Standing Calf Raise (Machine)",
+  "name": "Machine Standing Calf Raise",
   "muscles": [
    {
     "name": "Calves",
@@ -7634,7 +7634,7 @@
  },
  {
   "id": "standing-calf-raise-machine-shrug",
-  "name": "Standing Calf Raise Machine Shrug",
+  "name": "Shrug on Standing Calf Raise Machine",
   "muscles": [
    {
     "name": "Traps",
@@ -7698,7 +7698,7 @@
  },
  {
   "id": "bent-knee-soleus-raise",
-  "name": "Bent Knee Soleus Raise",
+  "name": "Bent-Knee Calf Raise",
   "muscles": [
    {
     "name": "Calves",
@@ -7728,7 +7728,7 @@
  },
  {
   "id": "bodyweight-donkey-calf-raise",
-  "name": "Bodyweight Donkey Calf Raise",
+  "name": "Donkey Calf Raise",
   "muscles": [
    {
     "name": "Calves",
@@ -7788,7 +7788,7 @@
  },
  {
   "id": "seated-calf-raise",
-  "name": "Seated Calf Raise",
+  "name": "Seated Dumbbell Calf Raise",
   "muscles": [
    {
     "name": "Calves",
@@ -7868,7 +7868,7 @@
  },
  {
   "id": "banded-eccentric-tibialis-raise",
-  "name": "Banded Eccentric Tibialis Raise",
+  "name": "Eccentric Band Dorsiflexion",
   "muscles": [
    {
     "name": "Tibialis",
@@ -7969,7 +7969,7 @@
  },
  {
   "id": "barbell-close-grip-bench-press",
-  "name": "Barbell Close Grip Bench Press",
+  "name": "Close-Grip Barbell Bench Press",
   "muscles": [
    {
     "name": "Triceps",
@@ -8045,7 +8045,7 @@
  },
  {
   "id": "barbell-incline-bench-press",
-  "name": "Barbell Incline Bench Press",
+  "name": "Incline Barbell Bench Press",
   "muscles": [
    {
     "name": "Chest",
@@ -8078,7 +8078,7 @@
  },
  {
   "id": "barbell-high-incline-bench-press",
-  "name": "Barbell High Incline Bench Press",
+  "name": "High-Incline Barbell Bench Press",
   "muscles": [
    {
     "name": "Front Delts",
@@ -8182,7 +8182,7 @@
  },
  {
   "id": "smith-machine-close-grip-bench-press",
-  "name": "Smith Machine Close Grip Bench Press",
+  "name": "Smith Machine Close-Grip Bench Press",
   "muscles": [
    {
     "name": "Triceps",
@@ -8395,7 +8395,7 @@
  },
  {
   "id": "dumbbell-incline-bench-press",
-  "name": "Dumbbell Incline Bench Press",
+  "name": "Incline Dumbbell Bench Press",
   "muscles": [
    {
     "name": "Chest",
@@ -8428,7 +8428,7 @@
  },
  {
   "id": "dumbbell-decline-bench-press",
-  "name": "Dumbbell Decline Bench Press",
+  "name": "Decline Dumbbell Bench Press",
   "muscles": [
    {
     "name": "Chest",
@@ -8499,7 +8499,7 @@
  },
  {
   "id": "dumbbell-neutral-high-incline-bench-press",
-  "name": "Dumbbell Neutral High Incline Bench Press",
+  "name": "Neutral-Grip High-Incline Dumbbell Bench Press",
   "muscles": [
    {
     "name": "Front Delts",
@@ -8532,7 +8532,7 @@
  },
  {
   "id": "floor-press",
-  "name": "Floor Press",
+  "name": "Dumbbell Floor Press",
   "muscles": [
    {
     "name": "Triceps",
@@ -8565,7 +8565,7 @@
  },
  {
   "id": "dumbbell-single-arm-chest-press",
-  "name": "Dumbbell Single Arm Chest Press",
+  "name": "Single-Arm Dumbbell Bench Press",
   "muscles": [
    {
     "name": "Chest",
@@ -8645,7 +8645,7 @@
  },
  {
   "id": "kettlebell-incline-bench-press",
-  "name": "Kettlebell Incline Bench Press",
+  "name": "Incline Kettlebell Bench Press",
   "muscles": [
    {
     "name": "Chest",
@@ -8711,7 +8711,7 @@
  },
  {
   "id": "dumbbell-chest-fly",
-  "name": "Dumbbell Chest Fly",
+  "name": "Flat Dumbbell Fly",
   "muscles": [
    {
     "name": "Chest",
@@ -8749,7 +8749,7 @@
  },
  {
   "id": "dumbbell-incline-chest-fly",
-  "name": "Dumbbell Incline Chest Fly",
+  "name": "Incline Dumbbell Fly",
   "muscles": [
    {
     "name": "Chest",
@@ -8782,7 +8782,7 @@
  },
  {
   "id": "dumbbell-decline-chest-fly",
-  "name": "Dumbbell Decline Chest Fly",
+  "name": "Decline Dumbbell Fly",
   "muscles": [
    {
     "name": "Chest",
@@ -8848,7 +8848,7 @@
  },
  {
   "id": "cable-bench-chest-fly",
-  "name": "Cable Bench Chest Fly",
+  "name": "Flat Bench Cable Fly",
   "muscles": [
    {
     "name": "Chest",
@@ -8886,7 +8886,7 @@
  },
  {
   "id": "cable-bench-press",
-  "name": "Cable Bench Press",
+  "name": "Flat Bench Cable Press",
   "muscles": [
    {
     "name": "Chest",
@@ -8924,7 +8924,7 @@
  },
  {
   "id": "cable-incline-bench-press",
-  "name": "Cable Incline Bench Press",
+  "name": "Incline Bench Cable Press",
   "muscles": [
    {
     "name": "Chest",
@@ -8957,7 +8957,7 @@
  },
  {
   "id": "cable-decline-bench-press",
-  "name": "Cable Decline Bench Press",
+  "name": "Decline Bench Cable Press",
   "muscles": [
    {
     "name": "Chest",
@@ -9142,7 +9142,7 @@
  },
  {
   "id": "barbell-skullcrusher",
-  "name": "Barbell Skullcrusher",
+  "name": "Barbell Skull Crusher",
   "muscles": [
    {
     "name": "Triceps",
@@ -9172,7 +9172,7 @@
  },
  {
   "id": "ez-bar-skullcrusher",
-  "name": "EZ Bar Skullcrusher",
+  "name": "EZ-Bar Skull Crusher",
   "muscles": [
    {
     "name": "Triceps",
@@ -9202,7 +9202,7 @@
  },
  {
   "id": "dumbbell-skullcrusher",
-  "name": "Dumbbell Skullcrusher",
+  "name": "Dumbbell Skull Crusher",
   "muscles": [
    {
     "name": "Triceps",
@@ -9232,7 +9232,7 @@
  },
  {
   "id": "dumbbell-decline-skullcrusher",
-  "name": "Dumbbell Decline Skullcrusher",
+  "name": "Decline Dumbbell Skull Crusher",
   "muscles": [
    {
     "name": "Triceps",
@@ -9291,7 +9291,7 @@
  },
  {
   "id": "push-up",
-  "name": "Push Up",
+  "name": "Push-Up",
   "muscles": [
    {
     "name": "Chest",
@@ -9333,7 +9333,7 @@
  },
  {
   "id": "wide-push-up",
-  "name": "Wide Push-Up",
+  "name": "Wide-Grip Push-Up",
   "muscles": [
    {
     "name": "Chest",
@@ -9375,7 +9375,7 @@
  },
  {
   "id": "bodyweight-knee-push-ups",
-  "name": "Bodyweight Knee Push Ups",
+  "name": "Knee Push-Up",
   "muscles": [
    {
     "name": "Chest",
@@ -9417,7 +9417,7 @@
  },
  {
   "id": "diamond-push-ups",
-  "name": "Diamond Push Ups",
+  "name": "Diamond Push-Up",
   "muscles": [
    {
     "name": "Triceps",
@@ -9459,7 +9459,7 @@
  },
  {
   "id": "incline-push-up",
-  "name": "Incline Push Up",
+  "name": "Incline Push-Up",
   "muscles": [
    {
     "name": "Chest",
@@ -9501,7 +9501,7 @@
  },
  {
   "id": "bodyweight-elevated-push-up",
-  "name": "Bodyweight Elevated Push Up",
+  "name": "Incline Push-Up (Low Box)",
   "muscles": [
    {
     "name": "Chest",
@@ -9543,7 +9543,7 @@
  },
  {
   "id": "close-grip-incline-push-up",
-  "name": "Close Grip Incline Push-Up",
+  "name": "Close-Grip Incline Push-Up",
   "muscles": [
    {
     "name": "Triceps",
@@ -9581,7 +9581,7 @@
  },
  {
   "id": "wide-incline-push-up",
-  "name": "Wide Incline Push-Up",
+  "name": "Wide-Grip Incline Push-Up",
   "muscles": [
    {
     "name": "Chest",
@@ -9619,7 +9619,7 @@
  },
  {
   "id": "decline-push-up",
-  "name": "Decline Push Up",
+  "name": "Decline Push-Up",
   "muscles": [
    {
     "name": "Chest",
@@ -9661,7 +9661,7 @@
  },
  {
   "id": "stability-ball-feet-elevated-push-up",
-  "name": "Stability Ball Feet Elevated Push-Up",
+  "name": "Feet-Elevated Stability Ball Push-Up",
   "muscles": [
    {
     "name": "Chest",
@@ -9703,7 +9703,7 @@
  },
  {
   "id": "dumbbell-close-grip-push-up",
-  "name": "Dumbbell Close Grip Push-Up",
+  "name": "Close-Grip Dumbbell Push-Up",
   "muscles": [
    {
     "name": "Triceps",
@@ -9787,7 +9787,7 @@
  },
  {
   "id": "reverse-grip-incline-push-up",
-  "name": "Reverse Grip Incline Push-Up",
+  "name": "Reverse-Grip Incline Push-Up",
   "muscles": [
    {
     "name": "Chest",
@@ -9955,7 +9955,7 @@
  },
  {
   "id": "incline-push-up-depth-jump",
-  "name": "Incline Push-Up Depth Jump",
+  "name": "Incline Plyometric Push-Up",
   "muscles": [
    {
     "name": "Chest",
@@ -10038,7 +10038,7 @@
  },
  {
   "id": "parallel-bar-dips",
-  "name": "Parallel Bar Dips",
+  "name": "Parallel Bar Dip",
   "muscles": [
    {
     "name": "Chest",
@@ -10113,7 +10113,7 @@
  },
  {
   "id": "bench-dips",
-  "name": "Bench Dips",
+  "name": "Bench Dip",
   "muscles": [
    {
     "name": "Triceps",
@@ -10151,7 +10151,7 @@
  },
  {
   "id": "machine-dips",
-  "name": "Machine Dips",
+  "name": "Machine Dip",
   "muscles": [
    {
     "name": "Triceps",
@@ -10303,7 +10303,7 @@
  },
  {
   "id": "lever-incline-single-arm-chest-press",
-  "name": "Lever Incline Single Arm Chest Press",
+  "name": "Single-Arm Incline Machine Chest Press",
   "muscles": [
    {
     "name": "Chest",
@@ -10345,7 +10345,7 @@
  },
  {
   "id": "lever-lying-chest-press-plate-loaded",
-  "name": "Lever Lying Chest Press Plate Loaded",
+  "name": "Plate-Loaded Lying Chest Press",
   "muscles": [
    {
     "name": "Chest",
@@ -10633,7 +10633,7 @@
  },
  {
   "id": "cable-standing-single-arm-chest-press",
-  "name": "Cable Standing Single Arm Chest Press",
+  "name": "Standing Single-Arm Cable Chest Press",
   "muscles": [
    {
     "name": "Chest",
@@ -10675,7 +10675,7 @@
  },
  {
   "id": "barbell-overhead-press",
-  "name": "Barbell Overhead Press",
+  "name": "Standing Barbell Overhead Press",
   "muscles": [
    {
     "name": "Front Delts",
@@ -10717,7 +10717,7 @@
  },
  {
   "id": "seated-barbell-military-press",
-  "name": "Seated Barbell Military Press",
+  "name": "Seated Barbell Overhead Press",
   "muscles": [
    {
     "name": "Front Delts",
@@ -10973,7 +10973,7 @@
  },
  {
   "id": "dumbbell-seated-overhead-press",
-  "name": "Dumbbell Seated Overhead Press",
+  "name": "Seated Dumbbell Overhead Press",
   "muscles": [
    {
     "name": "Front Delts",
@@ -11015,7 +11015,7 @@
  },
  {
   "id": "standing-neutral-grip-dumbbell-overhead-press",
-  "name": "Standing Neutral Grip Dumbbell Overhead Press",
+  "name": "Standing Neutral-Grip Dumbbell Overhead Press",
   "muscles": [
    {
     "name": "Front Delts",
@@ -11103,7 +11103,7 @@
  },
  {
   "id": "dumbbell-single-arm-neutral-overhead-press",
-  "name": "Dumbbell Single Arm Neutral Overhead Press",
+  "name": "Single-Arm Neutral-Grip Dumbbell Overhead Press",
   "muscles": [
    {
     "name": "Front Delts",
@@ -11149,7 +11149,7 @@
  },
  {
   "id": "standing-alternating-dumbbell-overhead-press",
-  "name": "Standing Alternating Dumbbell Overhead Press",
+  "name": "Alternating Dumbbell Overhead Press",
   "muscles": [
    {
     "name": "Front Delts",
@@ -11191,7 +11191,7 @@
  },
  {
   "id": "two-arm-kettlebell-military-press",
-  "name": "Two Arm Kettlebell Military Press",
+  "name": "Double Kettlebell Overhead Press",
   "muscles": [
    {
     "name": "Front Delts",
@@ -11233,7 +11233,7 @@
  },
  {
   "id": "kettlebell-seated-overhead-press",
-  "name": "Kettlebell Seated Overhead Press",
+  "name": "Seated Kettlebell Overhead Press",
   "muscles": [
    {
     "name": "Front Delts",
@@ -11275,7 +11275,7 @@
  },
  {
   "id": "single-arm-kettlebell-military-press-to-side",
-  "name": "Single Arm Kettlebell Military Press to Side",
+  "name": "Single-Arm Kettlebell Military Press to the Side",
   "muscles": [
    {
     "name": "Front Delts",
@@ -11455,7 +11455,7 @@
  },
  {
   "id": "selectorized-overhead-press-machine",
-  "name": "Selectorized Overhead Press Machine",
+  "name": "Machine Overhead Press",
   "muscles": [
    {
     "name": "Front Delts",
@@ -11497,7 +11497,7 @@
  },
  {
   "id": "machine-plate-loaded-front-military-press",
-  "name": "Machine Plate Loaded Front Military Press",
+  "name": "Plate-Loaded Overhead Press",
   "muscles": [
    {
     "name": "Front Delts",
@@ -11661,7 +11661,7 @@
  },
  {
   "id": "dumbbell-seated-lateral-raises",
-  "name": "Dumbbell Seated Lateral Raises",
+  "name": "Seated Dumbbell Lateral Raise",
   "muscles": [
    {
     "name": "Side Delts",
@@ -11699,7 +11699,7 @@
  },
  {
   "id": "dumbbell-seated-full-lateral-raise",
-  "name": "Dumbbell Seated Full Lateral Raise",
+  "name": "Seated Dumbbell Full-Range Lateral Raise",
   "muscles": [
    {
     "name": "Side Delts",
@@ -11775,7 +11775,7 @@
  },
  {
   "id": "band-single-arm-lateral-raise",
-  "name": "Band Single Arm Lateral Raise",
+  "name": "Single-Arm Band Lateral Raise",
   "muscles": [
    {
     "name": "Side Delts",
@@ -11813,7 +11813,7 @@
  },
  {
   "id": "cable-low-single-arm-lateral-raise",
-  "name": "Cable Low Single Arm Lateral Raise",
+  "name": "Single-Arm Low-Pulley Cable Lateral Raise",
   "muscles": [
    {
     "name": "Side Delts",
@@ -11851,7 +11851,7 @@
  },
  {
   "id": "leaning-single-arm-dumbbell-lateral-raise",
-  "name": "Leaning Single Arm Dumbbell Lateral Raise",
+  "name": "Leaning Single-Arm Dumbbell Lateral Raise",
   "muscles": [
    {
     "name": "Side Delts",
@@ -11965,7 +11965,7 @@
  },
  {
   "id": "lying-single-arm-lateral-raise",
-  "name": "Lying Single Arm Lateral Raise",
+  "name": "Side-Lying Single-Arm Dumbbell Lateral Raise",
   "muscles": [
    {
     "name": "Side Delts",
@@ -12003,7 +12003,7 @@
  },
  {
   "id": "dumbbell-lying-single-arm-rear-lateral-raise",
-  "name": "Dumbbell Lying Single Arm Rear Lateral Raise",
+  "name": "Side-Lying Single-Arm Dumbbell Rear Delt Raise",
   "muscles": [
    {
     "name": "Rear Delts",
@@ -12041,7 +12041,7 @@
  },
  {
   "id": "single-arm-incline-lateral-raise",
-  "name": "Single Arm Incline Lateral Raise",
+  "name": "Single-Arm Incline Dumbbell Lateral Raise",
   "muscles": [
    {
     "name": "Side Delts",
@@ -12307,7 +12307,7 @@
  },
  {
   "id": "dumbbell-incline-front-raise",
-  "name": "Dumbbell Incline Front Raise",
+  "name": "Incline Dumbbell Front Raise",
   "muscles": [
    {
     "name": "Front Delts",
@@ -12345,7 +12345,7 @@
  },
  {
   "id": "dumbbell-laying-reverse-fly",
-  "name": "Dumbbell Laying Reverse Fly",
+  "name": "Chest-Supported Dumbbell Reverse Fly",
   "muscles": [
    {
     "name": "Rear Delts",
@@ -12387,7 +12387,7 @@
  },
  {
   "id": "dumbbell-rear-delt-fly",
-  "name": "Dumbbell Rear Delt Fly",
+  "name": "Bent-Over Dumbbell Rear Delt Fly",
   "muscles": [
    {
     "name": "Rear Delts",
@@ -12429,7 +12429,7 @@
  },
  {
   "id": "dumbbell-seated-rear-delt-fly",
-  "name": "Dumbbell Seated Rear Delt Fly",
+  "name": "Seated Bent-Over Dumbbell Rear Delt Fly",
   "muscles": [
    {
     "name": "Rear Delts",
@@ -12471,7 +12471,7 @@
  },
  {
   "id": "cable-crossover-rear-delt-fly",
-  "name": "Cable Crossover Rear Delt Fly",
+  "name": "Cable Rear Delt Fly",
   "muscles": [
    {
     "name": "Rear Delts",
@@ -12513,7 +12513,7 @@
  },
  {
   "id": "prone-y-t-raises",
-  "name": "Prone Y T Raises",
+  "name": "Prone Y-T Raise",
   "muscles": [
    {
     "name": "Traps",
@@ -12551,7 +12551,7 @@
  },
  {
   "id": "anti-gravity-press",
-  "name": "Anti Gravity Press",
+  "name": "Anti-Gravity Press",
   "muscles": [
    {
     "name": "Front Delts",
@@ -12635,7 +12635,7 @@
  },
  {
   "id": "ez-bar-upright-row",
-  "name": "EZ Bar Upright Row",
+  "name": "EZ-Bar Upright Row",
   "muscles": [
    {
     "name": "Side Delts",
@@ -12719,7 +12719,7 @@
  },
  {
   "id": "dumbbell-single-arm-upright-row",
-  "name": "Dumbbell Single Arm Upright Row",
+  "name": "Single-Arm Dumbbell Upright Row",
   "muscles": [
    {
     "name": "Side Delts",
@@ -13043,7 +13043,7 @@
  },
  {
   "id": "smith-machine-standing-shrugs",
-  "name": "Smith Machine Standing Shrugs",
+  "name": "Smith Machine Shrug",
   "muscles": [
    {
     "name": "Traps",
@@ -13081,7 +13081,7 @@
  },
  {
   "id": "dumbbell-seated-shrug",
-  "name": "Dumbbell Seated Shrug",
+  "name": "Seated Dumbbell Shrug",
   "muscles": [
    {
     "name": "Traps",
@@ -13157,7 +13157,7 @@
  },
  {
   "id": "barbell-behind-the-back-30-degree-shrug",
-  "name": "Barbell Behind The Back 30 Degree Shrug",
+  "name": "Behind-the-Back Barbell Shrug (30-Degree)",
   "muscles": [
    {
     "name": "Traps",
@@ -13195,7 +13195,7 @@
  },
  {
   "id": "cable-30-degree-shrug",
-  "name": "Cable 30 Degree Shrug",
+  "name": "Cable Shrug (30-Degree)",
   "muscles": [
    {
     "name": "Traps",
@@ -13233,7 +13233,7 @@
  },
  {
   "id": "band-external-rotation",
-  "name": "Band External Rotation",
+  "name": "Band Shoulder External Rotation",
   "muscles": [
    {
     "name": "Rear Delts",
@@ -13267,7 +13267,7 @@
  },
  {
   "id": "cable-external-rotation",
-  "name": "Cable External Rotation",
+  "name": "Cable Shoulder External Rotation",
   "muscles": [
    {
     "name": "Rear Delts",
@@ -13301,7 +13301,7 @@
  },
  {
   "id": "band-internal-rotation-endurance-test",
-  "name": "Band Internal Rotation Endurance Test",
+  "name": "Band Shoulder Internal Rotation Endurance Test",
   "muscles": [
    {
     "name": "Front Delts",
@@ -13515,7 +13515,7 @@
  },
  {
   "id": "overhead-hold-with-load",
-  "name": "Overhead Hold with Load",
+  "name": "Barbell Overhead Hold",
   "muscles": [
    {
     "name": "Front Delts",
@@ -13548,11 +13548,6 @@
     "id": "slouch",
     "label": "Upper back slouches",
     "region": "back"
-   },
-   {
-    "id": "tempo",
-    "label": "Rushing the reps",
-    "region": "torso"
    }
   ],
   "frames": 120,
@@ -13561,7 +13556,7 @@
  },
  {
   "id": "smith-machine-single-arm-shoulder-press-seated-side-on",
-  "name": "Smith Machine Single Arm Shoulder Press Seated Side On",
+  "name": "Seated Single-Arm Smith Machine Shoulder Press (Side-On)",
   "muscles": [
    {
     "name": "Front Delts",
@@ -13603,7 +13598,7 @@
  },
  {
   "id": "broomstick-pass-throughs",
-  "name": "Broomstick Pass Throughs",
+  "name": "Dowel Shoulder Pass-Through",
   "muscles": [
    {
     "name": "Front Delts",
@@ -13645,7 +13640,7 @@
  },
  {
   "id": "band-shoulder-dislocates",
-  "name": "Band Shoulder Dislocates",
+  "name": "Band Shoulder Pass-Through",
   "muscles": [
    {
     "name": "Front Delts",
@@ -13687,7 +13682,7 @@
  },
  {
   "id": "arm-circles-front-back",
-  "name": "Arm Circles Front / Back",
+  "name": "Arm Circles (Forward and Backward)",
   "muscles": [
    {
     "name": "Side Delts",
@@ -13860,7 +13855,7 @@
  },
  {
   "id": "reverse-grip-barbell-curl",
-  "name": "Reverse Grip Barbell Curl",
+  "name": "Barbell Reverse Curl",
   "muscles": [
    {
     "name": "Forearms",
@@ -13996,7 +13991,7 @@
  },
  {
   "id": "alternating-hammer-curl",
-  "name": "Alternating Hammer Curl",
+  "name": "Alternating Dumbbell Hammer Curl",
   "muscles": [
    {
     "name": "Biceps",
@@ -14030,7 +14025,7 @@
  },
  {
   "id": "cross-body-hammer-curl",
-  "name": "Cross-Body Hammer Curl",
+  "name": "Cross-Body Dumbbell Hammer Curl",
   "muscles": [
    {
     "name": "Biceps",
@@ -14064,7 +14059,7 @@
  },
  {
   "id": "dumbbell-standing-single-arm-curl",
-  "name": "Dumbbell Standing Single Arm Curl",
+  "name": "Single-Arm Dumbbell Curl",
   "muscles": [
    {
     "name": "Biceps",
@@ -14098,7 +14093,7 @@
  },
  {
   "id": "dumbbell-standing-single-arm-hammer-curl",
-  "name": "Dumbbell Standing Single Arm Hammer Curl",
+  "name": "Single-Arm Dumbbell Hammer Curl",
   "muscles": [
    {
     "name": "Biceps",
@@ -14234,7 +14229,7 @@
  },
  {
   "id": "backpack-curls",
-  "name": "Backpack Curls",
+  "name": "Backpack Curl",
   "muscles": [
    {
     "name": "Biceps",
@@ -14302,7 +14297,7 @@
  },
  {
   "id": "cable-bar-curl",
-  "name": "Cable Bar Curl",
+  "name": "Cable Curl (Straight Bar)",
   "muscles": [
    {
     "name": "Biceps",
@@ -14336,7 +14331,7 @@
  },
  {
   "id": "cable-bar-reverse-grip-curl",
-  "name": "Cable Bar Reverse Grip Curl",
+  "name": "Cable Reverse Curl (Straight Bar)",
   "muscles": [
    {
     "name": "Forearms",
@@ -14404,7 +14399,7 @@
  },
  {
   "id": "bayesian-curl",
-  "name": "Bayesian Curl",
+  "name": "Bayesian Cable Curl",
   "muscles": [
    {
     "name": "Biceps",
@@ -14438,7 +14433,7 @@
  },
  {
   "id": "dumbbell-incline-curl",
-  "name": "Dumbbell Incline Curl",
+  "name": "Incline Dumbbell Curl",
   "muscles": [
    {
     "name": "Biceps",
@@ -14472,7 +14467,7 @@
  },
  {
   "id": "dumbbell-incline-hammer-curl",
-  "name": "Dumbbell Incline Hammer Curl",
+  "name": "Incline Dumbbell Hammer Curl",
   "muscles": [
    {
     "name": "Biceps",
@@ -14574,7 +14569,7 @@
  },
  {
   "id": "ez-bar-preacher-curl",
-  "name": "EZ Bar Preacher Curl",
+  "name": "EZ-Bar Preacher Curl",
   "muscles": [
    {
     "name": "Biceps",
@@ -14608,7 +14603,7 @@
  },
  {
   "id": "ez-bar-reverse-preacher-curl",
-  "name": "EZ Bar Reverse Preacher Curl",
+  "name": "EZ-Bar Reverse Preacher Curl",
   "muscles": [
    {
     "name": "Forearms",
@@ -14744,7 +14739,7 @@
  },
  {
   "id": "dumbbell-single-arm-incline-bench-preacher-curl",
-  "name": "Dumbbell Single Arm Incline Bench Preacher Curl",
+  "name": "Single-Arm Dumbbell Preacher Curl on Incline Bench",
   "muscles": [
    {
     "name": "Biceps",
@@ -14778,7 +14773,7 @@
  },
  {
   "id": "towel-isometric-curls",
-  "name": "Towel Isometric Curls",
+  "name": "Isometric Towel Curl",
   "muscles": [
    {
     "name": "Biceps",
@@ -14812,7 +14807,7 @@
  },
  {
   "id": "cable-bar-pushdown",
-  "name": "Cable Bar Pushdown",
+  "name": "Triceps Pushdown (Straight Bar)",
   "muscles": [
    {
     "name": "Triceps",
@@ -14846,7 +14841,7 @@
  },
  {
   "id": "reverse-grip-tricep-pushdown",
-  "name": "Reverse-Grip Tricep Pushdown",
+  "name": "Reverse-Grip Triceps Pushdown",
   "muscles": [
    {
     "name": "Triceps",
@@ -14880,7 +14875,7 @@
  },
  {
   "id": "cable-rope-pushdown",
-  "name": "Cable Rope Pushdown",
+  "name": "Triceps Pushdown (Rope)",
   "muscles": [
    {
     "name": "Triceps",
@@ -14914,7 +14909,7 @@
  },
  {
   "id": "machine-cable-v-bar-push-downs",
-  "name": "Machine Cable V Bar Push Downs",
+  "name": "Triceps Pushdown (V-Bar)",
   "muscles": [
    {
     "name": "Triceps",
@@ -14948,7 +14943,7 @@
  },
  {
   "id": "cable-single-arm-rope-pushdown",
-  "name": "Cable Single Arm Rope Pushdown",
+  "name": "Single-Arm Triceps Pushdown (Rope)",
   "muscles": [
    {
     "name": "Triceps",
@@ -14982,7 +14977,7 @@
  },
  {
   "id": "cross-body-cable-tricep-extension",
-  "name": "Cross Body Cable Tricep Extension",
+  "name": "Cross-Body Cable Triceps Extension",
   "muscles": [
    {
     "name": "Triceps",
@@ -15012,7 +15007,7 @@
  },
  {
   "id": "cable-rope-overhead-tricep-extension",
-  "name": "Cable Rope Overhead Tricep Extension",
+  "name": "Cable Overhead Triceps Extension (Rope)",
   "muscles": [
    {
     "name": "Triceps",
@@ -15042,7 +15037,7 @@
  },
  {
   "id": "cable-overhead-straight-bar-extensions",
-  "name": "Cable Overhead Straight Bar Extensions",
+  "name": "Cable Overhead Triceps Extension (Straight Bar)",
   "muscles": [
    {
     "name": "Triceps",
@@ -15072,7 +15067,7 @@
  },
  {
   "id": "cable-overhead-tricep-press",
-  "name": "Cable Overhead Tricep Press",
+  "name": "Low-Pulley Cable Overhead Triceps Extension (Rope)",
   "muscles": [
    {
     "name": "Triceps",
@@ -15102,7 +15097,7 @@
  },
  {
   "id": "single-arm-overhead-cable-extension",
-  "name": "Single-Arm Overhead Cable Extension",
+  "name": "Single-Arm Cable Overhead Triceps Extension",
   "muscles": [
    {
     "name": "Triceps",
@@ -15132,7 +15127,7 @@
  },
  {
   "id": "single-arm-tricep-extension",
-  "name": "Single-Arm Tricep Extension",
+  "name": "Single-Arm Dumbbell Overhead Triceps Extension",
   "muscles": [
    {
     "name": "Triceps",
@@ -15162,7 +15157,7 @@
  },
  {
   "id": "dumbbell-seated-overhead-tricep-extension",
-  "name": "Dumbbell Seated Overhead Tricep Extension",
+  "name": "Seated Dumbbell Overhead Triceps Extension",
   "muscles": [
    {
     "name": "Triceps",
@@ -15192,7 +15187,7 @@
  },
  {
   "id": "dumbbell-tricep-kickback",
-  "name": "Dumbbell Tricep Kickback",
+  "name": "Dumbbell Triceps Kickback",
   "muscles": [
    {
     "name": "Triceps",
@@ -15226,7 +15221,7 @@
  },
  {
   "id": "band-tricep-kickbacks",
-  "name": "Band Tricep Kickbacks",
+  "name": "Band Triceps Kickback",
   "muscles": [
    {
     "name": "Triceps",
@@ -15260,7 +15255,7 @@
  },
  {
   "id": "cable-tricep-kickback",
-  "name": "Cable Tricep Kickback",
+  "name": "Cable Triceps Kickback",
   "muscles": [
    {
     "name": "Triceps",
@@ -15294,7 +15289,7 @@
  },
  {
   "id": "machine-tricep-extension",
-  "name": "Machine Tricep Extension",
+  "name": "Machine Triceps Extension",
   "muscles": [
    {
     "name": "Triceps",
@@ -15414,7 +15409,7 @@
  },
  {
   "id": "loaded-wrist-flexor-eccentric",
-  "name": "Loaded Wrist Flexor Eccentric",
+  "name": "Eccentric Wrist Curl",
   "muscles": [
    {
     "name": "Forearms",
@@ -15444,7 +15439,7 @@
  },
  {
   "id": "loaded-wrist-extensor-eccentric",
-  "name": "Loaded Wrist Extensor Eccentric",
+  "name": "Eccentric Wrist Extension",
   "muscles": [
    {
     "name": "Forearms",
@@ -15504,7 +15499,7 @@
  },
  {
   "id": "controlled-forearm-pronation-supination",
-  "name": "Controlled Forearm Pronation Supination",
+  "name": "Forearm Pronation and Supination",
   "muscles": [
    {
     "name": "Forearms",
@@ -15568,7 +15563,7 @@
  },
  {
   "id": "barbell-bent-over-row",
-  "name": "Barbell Bent Over Row",
+  "name": "Barbell Bent-Over Row",
   "muscles": [
    {
     "name": "Upper Back",
@@ -15618,7 +15613,7 @@
  },
  {
   "id": "barbell-bent-over-row-overhand",
-  "name": "Barbell Bent Over Row - Overhand",
+  "name": "Wide-Grip Barbell Bent-Over Row",
   "muscles": [
    {
     "name": "Upper Back",
@@ -15668,7 +15663,7 @@
  },
  {
   "id": "underhand-barbell-row",
-  "name": "Underhand Barbell Row",
+  "name": "Underhand-Grip Barbell Bent-Over Row",
   "muscles": [
    {
     "name": "Lats",
@@ -15906,7 +15901,7 @@
  },
  {
   "id": "dumbbell-row-bilateral",
-  "name": "Dumbbell Row Bilateral",
+  "name": "Dumbbell Bent-Over Row",
   "muscles": [
    {
     "name": "Upper Back",
@@ -15956,7 +15951,7 @@
  },
  {
   "id": "kettlebell-row",
-  "name": "Kettlebell Row",
+  "name": "Kettlebell Bent-Over Row",
   "muscles": [
    {
     "name": "Upper Back",
@@ -16006,7 +16001,7 @@
  },
  {
   "id": "backpack-row",
-  "name": "Backpack Row",
+  "name": "Backpack Bent-Over Row",
   "muscles": [
    {
     "name": "Upper Back",
@@ -16056,7 +16051,7 @@
  },
  {
   "id": "band-row",
-  "name": "Band Row",
+  "name": "Band Bent-Over Row",
   "muscles": [
    {
     "name": "Upper Back",
@@ -16160,7 +16155,7 @@
  },
  {
   "id": "dumbbell-single-arm-row",
-  "name": "Dumbbell Single Arm Row",
+  "name": "Single-Arm Dumbbell Row",
   "muscles": [
    {
     "name": "Upper Back",
@@ -16210,7 +16205,7 @@
  },
  {
   "id": "kettlebell-single-arm-row",
-  "name": "Kettlebell Single Arm Row",
+  "name": "Single-Arm Kettlebell Row",
   "muscles": [
    {
     "name": "Upper Back",
@@ -16260,7 +16255,7 @@
  },
  {
   "id": "dumbbell-row-unilateral",
-  "name": "Dumbbell Row Unilateral",
+  "name": "Staggered-Stance Single-Arm Dumbbell Row",
   "muscles": [
    {
     "name": "Upper Back",
@@ -16310,7 +16305,7 @@
  },
  {
   "id": "kettlebell-row-single",
-  "name": "Kettlebell Row (Single)",
+  "name": "Staggered-Stance Single-Arm Kettlebell Row",
   "muscles": [
    {
     "name": "Upper Back",
@@ -16456,7 +16451,7 @@
  },
  {
   "id": "landmine-t-bar-rows",
-  "name": "Landmine T Bar Rows",
+  "name": "Landmine T-Bar Row",
   "muscles": [
    {
     "name": "Upper Back",
@@ -16556,7 +16551,7 @@
  },
  {
   "id": "dumbbell-incline-row-elbows-in",
-  "name": "Dumbbell Incline Row (Elbows In)",
+  "name": "Chest-Supported Dumbbell Row (Elbows In)",
   "muscles": [
    {
     "name": "Lats",
@@ -16648,7 +16643,7 @@
  },
  {
   "id": "machine-plate-loaded-t-bar-row",
-  "name": "Machine Plate Loaded T Bar Row",
+  "name": "Plate-Loaded T-Bar Row",
   "muscles": [
    {
     "name": "Upper Back",
@@ -16836,7 +16831,7 @@
  },
  {
   "id": "towel-doorframe-row",
-  "name": "Towel Doorframe Row",
+  "name": "Doorframe Row (Towel)",
   "muscles": [
    {
     "name": "Upper Back",
@@ -16882,7 +16877,7 @@
  },
  {
   "id": "kettlebell-renegade-rows",
-  "name": "Kettlebell Renegade Rows",
+  "name": "Kettlebell Renegade Row",
   "muscles": [
    {
     "name": "Upper Back",
@@ -16932,7 +16927,7 @@
  },
  {
   "id": "machine-seated-cable-row",
-  "name": "Machine Seated Cable Row",
+  "name": "Seated Cable Row",
   "muscles": [
    {
     "name": "Upper Back",
@@ -17028,7 +17023,7 @@
  },
  {
   "id": "straight-bar-bench-mid-row",
-  "name": "Straight Bar Bench Mid Row",
+  "name": "Seated Cable Row (Straight Bar)",
   "muscles": [
    {
     "name": "Upper Back",
@@ -17078,7 +17073,7 @@
  },
  {
   "id": "cable-supinating-row",
-  "name": "Cable Supinating Row",
+  "name": "Seated Supinating Cable Row",
   "muscles": [
    {
     "name": "Upper Back",
@@ -17094,7 +17089,7 @@
    },
    {
     "name": "Biceps",
-    "share": 0.6
+    "share": 0.7
    },
    {
     "name": "Traps",
@@ -17103,10 +17098,6 @@
    {
     "name": "Lower Back",
     "share": 0.4
-   },
-   {
-    "name": "Biceps",
-    "share": 0.7
    }
   ],
   "mistakes": [
@@ -17132,7 +17123,7 @@
  },
  {
   "id": "cable-seated-single-arm-row",
-  "name": "Cable Seated Single Arm Row",
+  "name": "Seated Single-Arm Cable Row",
   "muscles": [
    {
     "name": "Upper Back",
@@ -17182,7 +17173,7 @@
  },
  {
   "id": "cable-single-arm-underhand-grip-row",
-  "name": "Cable Single Arm Underhand Grip Row",
+  "name": "Seated Single-Arm Cable Row (Underhand Grip)",
   "muscles": [
    {
     "name": "Lats",
@@ -17224,7 +17215,7 @@
  },
  {
   "id": "cable-row-bar-standing-row",
-  "name": "Cable Row Bar Standing Row",
+  "name": "Standing Cable Row (Straight Bar)",
   "muscles": [
    {
     "name": "Upper Back",
@@ -17274,7 +17265,7 @@
  },
  {
   "id": "cable-single-arm-neutral-grip-row",
-  "name": "Cable Single Arm Neutral Grip Row",
+  "name": "Standing Single-Arm Cable Row (Neutral Grip)",
   "muscles": [
    {
     "name": "Upper Back",
@@ -17324,7 +17315,7 @@
  },
  {
   "id": "cable-single-arm-rear-delt-row",
-  "name": "Cable Single Arm Rear Delt Row",
+  "name": "Standing Single-Arm Cable Rear Delt Row",
   "muscles": [
    {
     "name": "Rear Delts",
@@ -17366,7 +17357,7 @@
  },
  {
   "id": "cable-single-arm-high-row-bench-supported",
-  "name": "Cable Single Arm High Row Bench Supported",
+  "name": "Bench-Supported Single-Arm Cable High Row",
   "muscles": [
    {
     "name": "Lats",
@@ -17450,7 +17441,7 @@
  },
  {
   "id": "hammer-strength-single-arm-high-row",
-  "name": "Hammer Strength Single Arm High Row",
+  "name": "Hammer Strength Single-Arm High Row",
   "muscles": [
    {
     "name": "Lats",
@@ -17542,7 +17533,7 @@
  },
  {
   "id": "hammer-strength-single-arm-iso-lateral-row",
-  "name": "Hammer Strength Single Arm Iso Lateral Row",
+  "name": "Hammer Strength Single-Arm Iso-Lateral Row",
   "muscles": [
    {
     "name": "Upper Back",
@@ -17592,7 +17583,7 @@
  },
  {
   "id": "machine-neutral-row",
-  "name": "Machine Neutral Row",
+  "name": "Machine Row (Neutral Grip)",
   "muscles": [
    {
     "name": "Upper Back",
@@ -17642,7 +17633,7 @@
  },
  {
   "id": "machine-underhand-row",
-  "name": "Machine Underhand Row",
+  "name": "Machine Row (Underhand Grip)",
   "muscles": [
    {
     "name": "Lats",
@@ -17684,7 +17675,7 @@
  },
  {
   "id": "cable-rope-face-pulls",
-  "name": "Cable Rope Face Pulls",
+  "name": "Cable Face Pull (Rope)",
   "muscles": [
    {
     "name": "Rear Delts",
@@ -17726,7 +17717,7 @@
  },
  {
   "id": "cable-bar-face-pull",
-  "name": "Cable Bar Face Pull",
+  "name": "Cable Face Pull (Straight Bar)",
   "muscles": [
    {
     "name": "Rear Delts",
@@ -17768,7 +17759,7 @@
  },
  {
   "id": "cable-rope-kneeling-face-pull",
-  "name": "Cable Rope Kneeling Face Pull",
+  "name": "Kneeling Cable Face Pull (Rope)",
   "muscles": [
    {
     "name": "Rear Delts",
@@ -17810,7 +17801,7 @@
  },
  {
   "id": "cable-seated-rope-face-pull",
-  "name": "Cable Seated Rope Face Pull",
+  "name": "Seated Cable Face Pull (Rope)",
   "muscles": [
    {
     "name": "Rear Delts",
@@ -17852,7 +17843,7 @@
  },
  {
   "id": "band-high-face-pull",
-  "name": "Band High Face Pull",
+  "name": "Band Face Pull",
   "muscles": [
    {
     "name": "Rear Delts",
@@ -17894,7 +17885,7 @@
  },
  {
   "id": "pull-ups",
-  "name": "Pull Ups",
+  "name": "Pull-Up",
   "muscles": [
    {
     "name": "Lats",
@@ -17994,7 +17985,7 @@
  },
  {
   "id": "chin-ups",
-  "name": "Chin Ups",
+  "name": "Chin-Up",
   "muscles": [
    {
     "name": "Lats",
@@ -18082,7 +18073,7 @@
  },
  {
   "id": "weighted-pull-ups",
-  "name": "Weighted Pull Ups",
+  "name": "Weighted Pull-Up",
   "muscles": [
    {
     "name": "Lats",
@@ -18132,7 +18123,7 @@
  },
  {
   "id": "band-assisted-pull-up",
-  "name": "Band Assisted Pull-Up",
+  "name": "Band-Assisted Pull-Up",
   "muscles": [
    {
     "name": "Lats",
@@ -18182,7 +18173,7 @@
  },
  {
   "id": "foot-assisted-pull-up",
-  "name": "Foot Assisted Pull-Up",
+  "name": "Foot-Assisted Pull-Up",
   "muscles": [
    {
     "name": "Lats",
@@ -18236,7 +18227,7 @@
  },
  {
   "id": "machine-assisted-pull-up",
-  "name": "Machine Assisted Pull Up",
+  "name": "Machine-Assisted Pull-Up",
   "muscles": [
    {
     "name": "Lats",
@@ -18443,7 +18434,7 @@
  },
  {
   "id": "muscle-up",
-  "name": "Muscle Up",
+  "name": "Muscle-Up",
   "muscles": [
    {
     "name": "Lats",
@@ -18589,7 +18580,7 @@
  },
  {
   "id": "narrow-pulldown",
-  "name": "Narrow Pulldown",
+  "name": "Close-Grip Underhand Lat Pulldown",
   "muscles": [
    {
     "name": "Lats",
@@ -18715,7 +18706,7 @@
  },
  {
   "id": "band-seated-pulldown",
-  "name": "Band Seated Pulldown",
+  "name": "Seated Band Lat Pulldown",
   "muscles": [
    {
     "name": "Lats",
@@ -18765,7 +18756,7 @@
  },
  {
   "id": "band-kneeling-pulldown",
-  "name": "Band Kneeling Pulldown",
+  "name": "Kneeling Band Lat Pulldown",
   "muscles": [
    {
     "name": "Lats",
@@ -18815,7 +18806,7 @@
  },
  {
   "id": "machine-pulldown",
-  "name": "Machine Pulldown",
+  "name": "Plate-Loaded Lat Pulldown",
   "muscles": [
    {
     "name": "Lats",
@@ -18865,7 +18856,7 @@
  },
  {
   "id": "lever-lateral-wide-pulldown",
-  "name": "Lever Lateral Wide Pulldown",
+  "name": "Plate-Loaded Wide-Grip Lat Pulldown",
   "muscles": [
    {
     "name": "Lats",
@@ -18949,7 +18940,7 @@
  },
  {
   "id": "straight-arm-lat-pulldown",
-  "name": "Straight-Arm Lat Pulldown",
+  "name": "Straight-Arm Pulldown",
   "muscles": [
    {
     "name": "Lats",
@@ -18975,7 +18966,7 @@
   "mistakes": [
    {
     "id": "bent",
-    "label": "Elbows bend, it becomes a pushdown",
+    "label": "Elbows bend (turns into a pushdown)",
     "region": "elbows"
    },
    {
@@ -18995,7 +18986,7 @@
  },
  {
   "id": "cable-rope-pullover",
-  "name": "Cable Rope Pullover",
+  "name": "Cable Pullover (Rope)",
   "muscles": [
    {
     "name": "Lats",
@@ -19021,7 +19012,7 @@
   "mistakes": [
    {
     "id": "bent",
-    "label": "Elbows bend, it becomes a pushdown",
+    "label": "Elbows bend (turns into a pushdown)",
     "region": "elbows"
    },
    {
@@ -19041,7 +19032,7 @@
  },
  {
   "id": "crunches",
-  "name": "Crunches",
+  "name": "Crunch",
   "muscles": [
    {
     "name": "Core",
@@ -19113,7 +19104,7 @@
  },
  {
   "id": "dumbbell-situp",
-  "name": "Dumbbell Situp",
+  "name": "Dumbbell Sit-Up",
   "muscles": [
    {
     "name": "Core",
@@ -19151,7 +19142,7 @@
  },
  {
   "id": "press-sit-up",
-  "name": "Press Sit-Up",
+  "name": "Barbell Press Sit-Up",
   "muscles": [
    {
     "name": "Core",
@@ -19209,15 +19200,11 @@
    },
    {
     "name": "Hip Flexors",
-    "share": 0.4
+    "share": 0.7
    },
    {
     "name": "Obliques",
     "share": 0.4
-   },
-   {
-    "name": "Hip Flexors",
-    "share": 0.7
    }
   ],
   "mistakes": [
@@ -19251,15 +19238,11 @@
    },
    {
     "name": "Hip Flexors",
-    "share": 0.4
+    "share": 0.6
    },
    {
     "name": "Obliques",
     "share": 0.4
-   },
-   {
-    "name": "Hip Flexors",
-    "share": 0.6
    }
   ],
   "mistakes": [
@@ -19272,11 +19255,6 @@
     "id": "neck",
     "label": "Chin is pulled to the chest",
     "region": "neck"
-   },
-   {
-    "id": "tempo",
-    "label": "Rushing the reps",
-    "region": "torso"
    }
   ],
   "frames": 120,
@@ -19285,7 +19263,7 @@
  },
  {
   "id": "lying-straight-leg-raise",
-  "name": "Lying Straight Leg Raise",
+  "name": "Lying Straight-Leg Raise",
   "muscles": [
    {
     "name": "Core",
@@ -19353,7 +19331,7 @@
  },
  {
   "id": "bicycle-crunches",
-  "name": "Bicycle Crunches",
+  "name": "Bicycle Crunch",
   "muscles": [
    {
     "name": "Core",
@@ -19429,7 +19407,7 @@
  },
  {
   "id": "dead-bug-weighted",
-  "name": "Dead Bug Weighted",
+  "name": "Weighted Dead Bug",
   "muscles": [
    {
     "name": "Core",
@@ -19615,7 +19593,7 @@
  },
  {
   "id": "dumbbell-decline-crunch-behind-head",
-  "name": "Dumbbell Decline Crunch Behind Head",
+  "name": "Decline Crunch with Dumbbell Behind Head",
   "muscles": [
    {
     "name": "Core",
@@ -19649,7 +19627,7 @@
  },
  {
   "id": "bench-dragon-flag",
-  "name": "Bench Dragon Flag",
+  "name": "Dragon Flag",
   "muscles": [
    {
     "name": "Core",
@@ -19750,7 +19728,7 @@
  },
  {
   "id": "selectorized-torso-rotation-machine",
-  "name": "Selectorized Torso Rotation Machine",
+  "name": "Machine Torso Rotation",
   "muscles": [
    {
     "name": "Obliques",
@@ -19784,7 +19762,7 @@
  },
  {
   "id": "front-plank-on-elbows",
-  "name": "Front Plank on Elbows",
+  "name": "Front Plank",
   "muscles": [
    {
     "name": "Core",
@@ -19914,7 +19892,7 @@
  },
  {
   "id": "hand-plank",
-  "name": "Hand Plank",
+  "name": "High Plank",
   "muscles": [
    {
     "name": "Core",
@@ -20085,7 +20063,7 @@
  },
  {
   "id": "elbow-side-plank",
-  "name": "Elbow Side Plank",
+  "name": "Side Plank",
   "muscles": [
    {
     "name": "Obliques",
@@ -20127,7 +20105,7 @@
  },
  {
   "id": "dumbbell-side-plank",
-  "name": "Dumbbell Side Plank",
+  "name": "Side Plank with Dumbbell",
   "muscles": [
    {
     "name": "Obliques",
@@ -20173,7 +20151,7 @@
  },
  {
   "id": "side-plank-lateral-raise",
-  "name": "Side Plank Lateral Raise",
+  "name": "Side Plank with Lateral Raise",
   "muscles": [
    {
     "name": "Obliques",
@@ -20257,7 +20235,7 @@
  },
  {
   "id": "hanging-knee-raises",
-  "name": "Hanging Knee Raises",
+  "name": "Hanging Knee Raise",
   "muscles": [
    {
     "name": "Core",
@@ -20360,7 +20338,7 @@
  },
  {
   "id": "dip-bar-knee-raise",
-  "name": "Dip Bar Knee Raise",
+  "name": "Parallel Bar Knee Raise",
   "muscles": [
    {
     "name": "Core",
@@ -20398,7 +20376,7 @@
  },
  {
   "id": "weighted-parallel-bar-straight-leg-raise",
-  "name": "Weighted Parallel Bar Straight Leg Raise",
+  "name": "Weighted Parallel Bar Straight-Leg Raise",
   "muscles": [
    {
     "name": "Core",
@@ -20440,7 +20418,7 @@
  },
  {
   "id": "l-sit-hold-parallel-bars",
-  "name": "L-Sit Hold Parallel Bars",
+  "name": "L-Sit Hold (Parallel Bars)",
   "muscles": [
    {
     "name": "Core",
@@ -20511,7 +20489,7 @@
  },
  {
   "id": "cable-wood-chopper",
-  "name": "Cable Wood Chopper",
+  "name": "Horizontal Cable Woodchop",
   "muscles": [
    {
     "name": "Obliques",
@@ -20553,7 +20531,7 @@
  },
  {
   "id": "standing-high-to-low-cable-chop",
-  "name": "Standing High-to-Low Cable Chop",
+  "name": "High-to-Low Cable Woodchop",
   "muscles": [
    {
     "name": "Obliques",
@@ -20595,7 +20573,7 @@
  },
  {
   "id": "cable-standing-low-to-high-wood-chopper",
-  "name": "Cable Standing Low To High Wood Chopper",
+  "name": "Low-to-High Cable Woodchop",
   "muscles": [
    {
     "name": "Obliques",
@@ -20637,7 +20615,7 @@
  },
  {
   "id": "band-wood-chopper",
-  "name": "Band Wood Chopper",
+  "name": "High-to-Low Band Woodchop",
   "muscles": [
    {
     "name": "Obliques",
@@ -20821,7 +20799,7 @@
  },
  {
   "id": "power-clean-no-overhead-press",
-  "name": "Power Clean - no overhead press",
+  "name": "Power Clean",
   "muscles": [
    {
     "name": "Glutes",
@@ -20995,7 +20973,7 @@
  },
  {
   "id": "barbell-clean-and-press",
-  "name": "Barbell Clean And Press",
+  "name": "Clean and Press",
   "muscles": [
    {
     "name": "Glutes",
@@ -21061,7 +21039,7 @@
  },
  {
   "id": "barbell-clean-and-jerk",
-  "name": "Barbell Clean and Jerk",
+  "name": "Clean and Jerk",
   "muscles": [
    {
     "name": "Glutes",
@@ -21235,7 +21213,7 @@
  },
  {
   "id": "barbell-snatch",
-  "name": "Barbell Snatch",
+  "name": "Snatch",
   "muscles": [
    {
     "name": "Glutes",
@@ -21297,7 +21275,7 @@
  },
  {
   "id": "barbell-power-snatch",
-  "name": "Barbell Power Snatch",
+  "name": "Power Snatch",
   "muscles": [
    {
     "name": "Glutes",
@@ -21421,7 +21399,7 @@
  },
  {
   "id": "barbell-muscle-snatch",
-  "name": "Barbell Muscle Snatch",
+  "name": "Muscle Snatch",
   "muscles": [
    {
     "name": "Glutes",
@@ -21591,7 +21569,7 @@
  },
  {
   "id": "single-arm-dumbbell-snatch",
-  "name": "Single Arm Dumbbell Snatch",
+  "name": "Single-Arm Dumbbell Snatch",
   "muscles": [
    {
     "name": "Glutes",
@@ -21645,7 +21623,7 @@
  },
  {
   "id": "dumbbell-single-arm-clean-and-press",
-  "name": "Dumbbell Single Arm Clean And Press",
+  "name": "Single-Arm Dumbbell Clean and Press",
   "muscles": [
    {
     "name": "Front Delts",
@@ -21807,7 +21785,7 @@
  },
  {
   "id": "squat-thrusts",
-  "name": "Squat Thrusts",
+  "name": "Squat Thrust",
   "muscles": [
    {
     "name": "Quads",
@@ -21853,7 +21831,7 @@
  },
  {
   "id": "devil-press",
-  "name": "Devil Press",
+  "name": "Devil's Press",
   "muscles": [
    {
     "name": "Front Delts",
@@ -22205,7 +22183,7 @@
  },
  {
   "id": "medicine-ball-throw",
-  "name": "Medicine Ball Throw",
+  "name": "Medicine Ball Chest Pass",
   "muscles": [
    {
     "name": "Chest",
@@ -22292,7 +22270,7 @@
  },
  {
   "id": "jump-squats",
-  "name": "Jump Squats",
+  "name": "Jump Squat",
   "muscles": [
    {
     "name": "Quads",
@@ -22338,7 +22316,7 @@
  },
  {
   "id": "pogo-hops",
-  "name": "Pogo Hops",
+  "name": "Pogo Jump",
   "muscles": [
    {
     "name": "Calves",
@@ -22354,11 +22332,6 @@
     "id": "slouch",
     "label": "Upper back slouches",
     "region": "back"
-   },
-   {
-    "id": "stiff",
-    "label": "Landing on stiff legs",
-    "region": "knees"
    },
    {
     "id": "lean",
@@ -22648,7 +22621,7 @@
  },
  {
   "id": "single-leg-hop",
-  "name": "Single Leg Hop",
+  "name": "Single-Leg Hop",
   "muscles": [
    {
     "name": "Calves",
@@ -22670,7 +22643,7 @@
   "mistakes": [
    {
     "id": "knees",
-    "label": "Knees cave in",
+    "label": "Knee caves in",
     "region": "knees"
    },
    {
@@ -22712,7 +22685,7 @@
   "mistakes": [
    {
     "id": "knees",
-    "label": "Knees cave in",
+    "label": "Knee caves in",
     "region": "knees"
    },
    {
@@ -23210,7 +23183,7 @@
  },
  {
   "id": "suspension-single-arm-row",
-  "name": "Suspension Single Arm Row",
+  "name": "Suspension Single-Arm Row",
   "muscles": [
    {
     "name": "Upper Back",
@@ -23260,7 +23233,7 @@
  },
  {
   "id": "suspension-single-arm-biceps-curl",
-  "name": "Suspension Single Arm Biceps Curl",
+  "name": "Suspension Single-Arm Biceps Curl",
   "muscles": [
    {
     "name": "Biceps",
@@ -23528,7 +23501,7 @@
  },
  {
   "id": "suspension-assisted-hip-hinge",
-  "name": "Suspension Assisted Hip Hinge",
+  "name": "Suspension-Assisted Hip Hinge",
   "muscles": [
    {
     "name": "Hamstrings",
@@ -23561,7 +23534,7 @@
  },
  {
   "id": "suspension-assisted-jump-squat",
-  "name": "Suspension Assisted Jump Squat",
+  "name": "Suspension-Assisted Jump Squat",
   "muscles": [
    {
     "name": "Quads",
@@ -23603,7 +23576,7 @@
  },
  {
   "id": "suspension-assisted-lateral-lunge",
-  "name": "Suspension Assisted Lateral Lunge",
+  "name": "Suspension-Assisted Lateral Lunge",
   "muscles": [
    {
     "name": "Adductors",
@@ -23645,7 +23618,7 @@
  },
  {
   "id": "suspension-assisted-reverse-lunge",
-  "name": "Suspension Assisted Reverse Lunge",
+  "name": "Suspension-Assisted Reverse Lunge",
   "muscles": [
    {
     "name": "Quads",
@@ -23683,7 +23656,7 @@
  },
  {
   "id": "suspension-assisted-single-leg-squat",
-  "name": "Suspension Assisted Single Leg Squat",
+  "name": "Suspension-Assisted Single-Leg Squat",
   "muscles": [
    {
     "name": "Quads",
@@ -23705,7 +23678,7 @@
   "mistakes": [
    {
     "id": "knees",
-    "label": "Knees cave in",
+    "label": "Knee caves in",
     "region": "knees"
    },
    {
@@ -23725,7 +23698,7 @@
  },
  {
   "id": "suspension-assisted-single-leg-hinge",
-  "name": "Suspension Assisted Single Leg Hinge",
+  "name": "Suspension-Assisted Single-Leg Hinge",
   "muscles": [
    {
     "name": "Hamstrings",
@@ -23959,7 +23932,7 @@
  },
  {
   "id": "suspension-single-leg-chest-press",
-  "name": "Suspension Single Leg Chest Press",
+  "name": "Suspension Single-Leg Chest Press",
   "muscles": [
    {
     "name": "Chest",
@@ -24165,7 +24138,7 @@
  },
  {
   "id": "suspension-single-arm-chest-press",
-  "name": "Suspension Single Arm Chest Press",
+  "name": "Suspension Single-Arm Chest Press",
   "muscles": [
    {
     "name": "Chest",
@@ -24234,7 +24207,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -24286,7 +24259,7 @@
  },
  {
   "id": "suspension-feet-elevated-push-up",
-  "name": "Suspension Feet Elevated Push-Up",
+  "name": "Suspension Feet-Elevated Push-Up",
   "muscles": [
    {
     "name": "Chest",
@@ -24759,7 +24732,7 @@
  },
  {
   "id": "suspension-half-kneeling-hip-flexor-stretch",
-  "name": "Suspension Half Kneeling Hip Flexor Stretch",
+  "name": "Suspension Half-Kneeling Hip Flexor Stretch",
   "muscles": [
    {
     "name": "Hip Flexors",
@@ -24778,7 +24751,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -24870,7 +24843,7 @@
  },
  {
   "id": "90-90-hip-switches",
-  "name": "90/90 Hip Switches",
+  "name": "90/90 Hip Switch",
   "muscles": [
    {
     "name": "Glutes",
@@ -24902,7 +24875,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -24940,7 +24913,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -24950,7 +24923,7 @@
  },
  {
   "id": "knee-flexion-extension-range-of-motion",
-  "name": "Knee Flexion Extension Range of Motion",
+  "name": "Knee Flexion and Extension Range of Motion",
   "muscles": [
    {
     "name": "Quads",
@@ -24969,7 +24942,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -25007,7 +24980,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -25017,7 +24990,7 @@
  },
  {
   "id": "abdominals-stretch-variation-four",
-  "name": "Abdominals Stretch Variation Four",
+  "name": "Supine Overhead Abdominal Stretch",
   "muscles": [
    {
     "name": "Core",
@@ -25050,7 +25023,7 @@
  },
  {
   "id": "thomas-test-hip-extension",
-  "name": "Thomas Test Hip Extension",
+  "name": "Thomas Test (Hip Extension)",
   "muscles": [
    {
     "name": "Hip Flexors",
@@ -25079,7 +25052,7 @@
  },
  {
   "id": "thoracic-extension-over-foam-roller",
-  "name": "Thoracic Extension over Foam Roller",
+  "name": "Foam Roller Thoracic Extension",
   "muscles": [
    {
     "name": "Lower Back",
@@ -25107,7 +25080,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -25117,7 +25090,7 @@
  },
  {
   "id": "open-book-rotation",
-  "name": "Open Book Rotation",
+  "name": "Open Book Thoracic Rotation",
   "muscles": [
    {
     "name": "Obliques",
@@ -25145,7 +25118,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -25155,7 +25128,7 @@
  },
  {
   "id": "cat-camel",
-  "name": "Cat Camel",
+  "name": "Cat-Camel",
   "muscles": [
    {
     "name": "Core",
@@ -25178,7 +25151,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -25216,7 +25189,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -25226,7 +25199,7 @@
  },
  {
   "id": "frog-rock-backs",
-  "name": "Frog Rock Backs",
+  "name": "Frog Rock-Back",
   "muscles": [
    {
     "name": "Adductors",
@@ -25254,7 +25227,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -25264,7 +25237,7 @@
  },
  {
   "id": "prone-press-up-spinal-extension",
-  "name": "Prone Press Up Spinal Extension",
+  "name": "Prone Press-Up",
   "muscles": [
    {
     "name": "Lower Back",
@@ -25282,7 +25255,7 @@
   "mistakes": [
    {
     "id": "shrug",
-    "label": "Shoulders sink to the ears",
+    "label": "Shoulders creep up to the ears",
     "region": "shoulders"
    },
    {
@@ -25297,7 +25270,7 @@
  },
  {
   "id": "abdominals-stretch-variation-one",
-  "name": "Abdominals Stretch Variation One",
+  "name": "Cobra Stretch",
   "muscles": [
    {
     "name": "Core",
@@ -25311,7 +25284,7 @@
   "mistakes": [
    {
     "id": "shrug",
-    "label": "Shoulders sink to the ears",
+    "label": "Shoulders creep up to the ears",
     "region": "shoulders"
    },
    {
@@ -25326,7 +25299,7 @@
  },
  {
   "id": "abdominals-stretch-variation-three",
-  "name": "Abdominals Stretch Variation Three",
+  "name": "Sphinx Stretch",
   "muscles": [
    {
     "name": "Core",
@@ -25340,7 +25313,7 @@
   "mistakes": [
    {
     "id": "shrug",
-    "label": "Shoulders sink to the ears",
+    "label": "Shoulders creep up to the ears",
     "region": "shoulders"
    },
    {
@@ -25355,7 +25328,7 @@
  },
  {
   "id": "abdominals-stretch-variation-two",
-  "name": "Abdominals Stretch Variation Two",
+  "name": "Kneeling Backbend Stretch",
   "muscles": [
    {
     "name": "Core",
@@ -25373,7 +25346,7 @@
   "mistakes": [
    {
     "id": "shrug",
-    "label": "Shoulders sink to the ears",
+    "label": "Shoulders creep up to the ears",
     "region": "shoulders"
    },
    {
@@ -25388,7 +25361,7 @@
  },
  {
   "id": "half-kneeling-hip-flexor-rock",
-  "name": "Half Kneeling Hip Flexor Rock",
+  "name": "Half-Kneeling Hip Flexor Rock",
   "muscles": [
    {
     "name": "Hip Flexors",
@@ -25416,7 +25389,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -25455,7 +25428,7 @@
  },
  {
   "id": "knee-to-wall-ankle-dorsiflexion-test",
-  "name": "Knee to Wall Ankle Dorsiflexion Test",
+  "name": "Knee-to-Wall Ankle Dorsiflexion Test",
   "muscles": [
    {
     "name": "Calves",
@@ -25484,7 +25457,7 @@
  },
  {
   "id": "adductor-groin-stretch",
-  "name": "Adductor Groin Stretch",
+  "name": "Standing Adductor Stretch",
   "muscles": [
    {
     "name": "Adductors",
@@ -25508,7 +25481,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -25518,7 +25491,7 @@
  },
  {
   "id": "leg-swings-front-to-back",
-  "name": "Leg Swings (Front to Back)",
+  "name": "Leg Swing (Front to Back)",
   "muscles": [
    {
     "name": "Hip Flexors",
@@ -25541,7 +25514,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -25551,7 +25524,7 @@
  },
  {
   "id": "single-leg-balance",
-  "name": "Single Leg Balance",
+  "name": "Single-Leg Balance",
   "muscles": [
    {
     "name": "Glutes",
@@ -25588,7 +25561,7 @@
  },
  {
   "id": "single-leg-balance-reach",
-  "name": "Single Leg Balance Reach",
+  "name": "Single-Leg Balance Reach",
   "muscles": [
    {
     "name": "Glutes",
@@ -25625,7 +25598,7 @@
  },
  {
   "id": "walking-knee-hugs",
-  "name": "Walking Knee Hugs",
+  "name": "Walking Knee Hug",
   "muscles": [
    {
     "name": "Glutes",
@@ -25648,7 +25621,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -25658,7 +25631,7 @@
  },
  {
   "id": "standing-wall-shoulder-opening-stretch",
-  "name": "Standing Wall Shoulder Opening Stretch",
+  "name": "Standing Wall Chest Stretch",
   "muscles": [
    {
     "name": "Chest",
@@ -25686,7 +25659,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -25728,7 +25701,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -25738,7 +25711,7 @@
  },
  {
   "id": "worlds-greatest-stretch",
-  "name": "World\u2019s Greatest Stretch",
+  "name": "World's Greatest Stretch",
   "muscles": [
    {
     "name": "Hip Flexors",
@@ -25778,7 +25751,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -25788,7 +25761,7 @@
  },
  {
   "id": "seated-ankle-circles",
-  "name": "Seated Ankle Circles",
+  "name": "Seated Ankle Circle",
   "muscles": [
    {
     "name": "Tibialis",
@@ -25812,7 +25785,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -25822,7 +25795,7 @@
  },
  {
   "id": "seated-chin-tuck-neck-retraction",
-  "name": "Seated Chin Tuck Neck Retraction",
+  "name": "Seated Chin Tuck",
   "muscles": [
    {
     "name": "Neck",
@@ -25846,7 +25819,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -25877,11 +25850,6 @@
     "id": "slouch",
     "label": "Upper back slouches",
     "region": "back"
-   },
-   {
-    "id": "tempo",
-    "label": "Rushing the reps",
-    "region": "torso"
    }
   ],
   "frames": 168,
@@ -25890,7 +25858,7 @@
  },
  {
   "id": "seated-pelvic-tilt-anterior-posterior",
-  "name": "Seated Pelvic Tilt Anterior Posterior",
+  "name": "Seated Pelvic Tilt (Anterior and Posterior)",
   "muscles": [
    {
     "name": "Lower Back",
@@ -25918,7 +25886,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -25928,7 +25896,7 @@
  },
  {
   "id": "seated-shoulder-rolls-scapular-retraction",
-  "name": "Seated Shoulder Rolls Scapular Retraction",
+  "name": "Seated Shoulder Roll with Scapular Retraction",
   "muscles": [
    {
     "name": "Traps",
@@ -25952,7 +25920,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -25962,7 +25930,7 @@
  },
  {
   "id": "seated-thoracic-extension-chest-opener",
-  "name": "Seated Thoracic Extension Chest Opener",
+  "name": "Seated Thoracic Extension",
   "muscles": [
    {
     "name": "Upper Back",
@@ -25990,7 +25958,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -26020,7 +25988,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -26050,7 +26018,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -26088,7 +26056,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -26118,7 +26086,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -26156,7 +26124,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -26166,7 +26134,7 @@
  },
  {
   "id": "heel-and-toe-walks",
-  "name": "Heel and Toe Walks",
+  "name": "Heel and Toe Walk",
   "muscles": [
    {
     "name": "Calves",
@@ -26185,7 +26153,7 @@
    },
    {
     "id": "tempo",
-    "label": "Rushing the reps",
+    "label": "Moving too fast",
     "region": "torso"
    }
   ],
@@ -26416,7 +26384,7 @@
  },
  {
   "id": "running-cooldown",
-  "name": "Running Cooldown",
+  "name": "Running Cool-Down",
   "muscles": [
    {
     "name": "Quads",
@@ -26462,7 +26430,7 @@
  },
  {
   "id": "hill-climb-repeats",
-  "name": "Hill Climb Repeats",
+  "name": "Hill Repeats",
   "muscles": [
    {
     "name": "Quads",
@@ -26554,7 +26522,7 @@
  },
  {
   "id": "high-knees-running",
-  "name": "High Knees Running",
+  "name": "High Knees",
   "muscles": [
    {
     "name": "Hip Flexors",
@@ -26595,7 +26563,7 @@
  },
  {
   "id": "bounds",
-  "name": "Bounds",
+  "name": "Bounding",
   "muscles": [
    {
     "name": "Glutes",
@@ -26673,7 +26641,7 @@
  },
  {
   "id": "single-leg-bound",
-  "name": "Single Leg Bound",
+  "name": "Single-Leg Bound",
   "muscles": [
    {
     "name": "Glutes",
@@ -26755,7 +26723,7 @@
  },
  {
   "id": "indoor-cycling-spin-bike",
-  "name": "Indoor Cycling (Spin Bike)",
+  "name": "Indoor Cycling",
   "muscles": [
    {
     "name": "Quads",
@@ -26801,7 +26769,7 @@
  },
  {
   "id": "steady-state-ride",
-  "name": "Steady State Ride",
+  "name": "Steady-State Cycling",
   "muscles": [
    {
     "name": "Quads",
@@ -26847,7 +26815,7 @@
  },
  {
   "id": "cycling-warmup",
-  "name": "Cycling Warmup",
+  "name": "Cycling Warm-Up",
   "muscles": [
    {
     "name": "Quads",
@@ -26893,7 +26861,7 @@
  },
  {
   "id": "cycling-cooldown",
-  "name": "Cycling Cooldown",
+  "name": "Cycling Cool-Down",
   "muscles": [
    {
     "name": "Quads",
@@ -27272,7 +27240,7 @@
  },
  {
   "id": "steady-state-rowing-machine",
-  "name": "Steady-State Rowing Machine",
+  "name": "Steady-State Rowing",
   "muscles": [
    {
     "name": "Quads",
@@ -27431,7 +27399,7 @@
  },
  {
   "id": "ski-erg",
-  "name": "Ski Erg",
+  "name": "SkiErg",
   "muscles": [
    {
     "name": "Lats",
@@ -27530,7 +27498,7 @@
  },
  {
   "id": "sled-push-pull",
-  "name": "Sled Push/Pull",
+  "name": "Sled Push",
   "muscles": [
    {
     "name": "Quads",

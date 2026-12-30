@@ -61,7 +61,7 @@ def kick_tower(g):
 ex('Cable Kickback', 'g h.6', [dict(hfL=22, kbL=26, lean=22), dict(hfL=-40, kbL=18, lean=30, bend=-6)], 3.0, None, {**STANDR, 'fyR': .06, 'drop': .014 - .06 / 1.82, 'h': (.17, 1.14, .53), 'th': (-1, 0, 0), 'el': (.7, -1, 0)}, arm='ik', hand='w', rig='grip', gear=kick_tower, camera=(1, .2, .35), **FK1)
 def bench_kick(g):
     c = g.pad(('shinR',), UP_, (.34, 1.25, .08), centre=V(0, 0, .22)); g.feet(c, c[2] - .42, c[2] + .42); p = g.tower(1.45, .16, back=1); g.cable(p, g.cuff('L'))
-ex('Cable Bench Straight Leg Kickback', 'g h.6', [dict(hfL=58, kbL=10), dict(hfL=-10, kbL=6)], 3.0, None, {**QUAD, 'pin': (0, .496, 0), 'h': (.12, .44, .56), 'ha': 0, 'apL': 20}, gear=bench_kick, **FOURS)
+ex('Cable Bench Straight Leg Kickback', 'g h.6', [dict(hfL=58, kbL=10), dict(hfL=-10, kbL=6)], 3.0, None, {**QUAD, 'lean': 90, 'hf': 90, 'pin': (0, .496, 0), 'h': (.12, .44, .56), 'ha': 0, 'apL': 20}, gear=bench_kick, **FOURS)
 def kick_machine(g):
     c = g.pad(('chest',), g.M[0][1][:, :3] @ V(0, 0, -1), (.34, .26, .08), centre=g.at('waist') + g.M[0][1][:, :3] @ Y * .27); g.beam([0, .03, .62], [0, c[1] - .02, c[2] + .07], .07); s = lambda i: g.sole('L', i, .012); t = lambda i: g.M[i][g.J.index('footL')][:, :3]; g.move(1, .20, .025, FRAME, lambda i: s(i) - t(i) @ V(0, 0, .15), lambda i: s(i) + t(i) @ V(0, 0, .15)); ax = V(0, 1.02, .16) * g.S; x = -.30; g.lever(ax, s, x); g.move(0, .36, .36, RUBBER, lambda i: V(x - .03, *(ax + (s(i) - ax) * .70)[1:]), lambda i: V(x - .08, *(ax + (s(i) - ax) * .70)[1:])); g.beam([x, .03, .62], [x, ax[1], ax[2]], .06); g.beam([x, .03, .62], [0, .03, .62], .06)
     g.box([.06, .03, .2], [.24, .06, 1.0]); y, z = g.mid(0)[1:]; g.tube([-.2, y, z], [.2, y, z], .015); g.beam([0, c[1] - .1, c[2] + .12], [0, y, z], .05); g.box([0, .03, .62], [.9, .06, .08])
@@ -69,7 +69,7 @@ ex('Glute Kickback Machine', 'g h.6', [dict(hfL=88, kbL=104, apL=0), dict(hfL=-1
 # --- hands and knees
 FM = lambda g: g.mat(-.75, .85)
 ex('Fire Hydrants', 'ab g.9', [dict(haR=1), dict(haR=54, pturn=4)], 2.8, None, QUAD, gear=FM, **{**FOURS, 'at': 'kneeL', 'camera': (.75, .3, .9)})
-ex('Quadruped Bent Knee Hip Extension', 'g h.6', [dict(hfL=90), dict(hfL=-4, apL=0)], 2.8, None, QUAD, gear=FM, **FOURS)
+ex('Quadruped Bent Knee Hip Extension', 'g h.6', [dict(hfL=83), dict(hfL=-6, apL=0)], 2.8, None, QUAD, gear=FM, **FOURS)
 ex('Hip Circles', 'ab hf.7 g.6', [dict(hfL=72, haL=2), dict(hfL=62, haL=44), dict(hfL=12, haL=42), dict(hfL=6, haL=4), dict(hfL=36, haL=0)], 3.4, [0, .22, .5, .72, .86], {**STANDR, 'kbL': 86, **HIPS}, flow=True, camera=(.6, .2, 1), **FK1)
 # --- machines for the inside and outside of the thighs
 def thigh_pads(side):

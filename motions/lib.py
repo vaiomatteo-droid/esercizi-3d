@@ -67,7 +67,7 @@ BRIDGE = dict(u=(.34, -.015, 1), el=(1, 0, -.1), eb=10, tw=175, pin=(0, .042, -1
 ONBACK = dict(root='pin', at='back', axes=(0, 1, 1), camera=(1, .22, .5))
 def up_(t, **m): return dict(lean=-90 - t, bend=.22 * t, nod=5 + .6 * t, **m)
 # on hands and knees
-QUAD = dict(lean=90, hf=90, kb=90, ap=62, ha=1, h=(.185, 0, .50), el=(.5, 0, -1), hy=0, pin=(0, .056, 0), nod=-10)
+QUAD = dict(lean=83, hf=83, kb=90, ap=62, ha=1, h=(.185, 0, .50), el=(.5, 0, -1), hy=0, pin=(0, .056, 0), nod=-10)
 FOURS = dict(root='pin', at='kneeR', axes=(0, 1, 1), leg='fk', arm='flat', camera=(1, .25, .45))
 # on the left side of the picture's body: head to -x, face to the camera
 SIDELIE = dict(pside=90, uL=(.07, 1, .18), elL=(.2, .3, 1), ebL=112, twL=90, uR=(-.05, -1, .28), elR=(.6, 0, -1), ebR=30, twR=80, sideR=0)

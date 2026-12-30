@@ -16,7 +16,7 @@ def pushup(name, m, wide=.27, hy=0, fy=0, low=.20, knees=False, sec=3.0, el=(.75
     foot = 66 if not knees else 0; k = [dict(lean=90 - a, ap=foot - (90 - a) if not knees else 40, **top), dict(lean=90 - a2, ap=foot - (90 - a2) if not knees else 40, **lowk)]
     ex(name, m, keys(k) if keys else k, sec, times, b, root='pin', at='knees' if knees else 'tips', leg='fk', **{'arm': 'flat', 'camera': (1, .25, .35), 'gear': gear, **kw}); return k, b
 PU = 'ch tr.8 fd.7 co.4'
-pushup('Push Up', PU); pushup('Wide Push-Up', 'ch fd.7 tr.5 co.4', wide=.385, el=(.9, .1, -.4), low=.17, arm=.468); pushup('Bodyweight Knee Push Ups', PU, knees=True, arm=.54, low=.29, gear=lambda g: g.mat(-1.5, .2))
+pushup('Push Up', PU); pushup('Wide Push-Up', 'ch fd.7 tr.5 co.4', wide=.385, el=(.9, .1, -.4), low=.17, arm=.468); pushup('Bodyweight Knee Push Ups', PU, knees=True, arm=.565, low=.29, gear=lambda g: g.mat(-1.5, .2))
 pushup('Diamond Push Ups', 'tr ch.8 fd.6 co.4', wide=.085, el=(.75, .1, -.8), hand=dict(hy=38), fz=.02, low=.22)
 def box(h, d=.42, w=1.1, z=0.): return lambda g: g.box([0, h * g.S / 2, z], [w, h * g.S, d], WOOD, .015)
 def bench_x(h, z=0., w=1.15):

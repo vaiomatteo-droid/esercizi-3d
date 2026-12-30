@@ -15,3 +15,8 @@ ex('Spacewheel Seated Row', 'ub la.9 rd.6 bi.6 tp.5 lb.4', [dict(h=(-.13, -.13, 
 # standing on the deck, a straight bar close to the legs, the strap between the feet
 import sets.d_hinge as hinge
 hinge.rdl('Spacewheel Romanian Deadlift', hinge.HM, 64, .055, dict(fw=.105, fo=10, gw=.168), sec=5.6, prop=None, times=TWICE, rig='grip', load=.2, gear=straight_bar, raised=lambda S: TOP + .001, camera=(.95, .22, .8))
+
+# along the deck: a foot on each mat, the axle and the strap between them
+import sets.b_lunge as lunge
+def between(g): z = (g.at('ankleL')[2] + g.at('ankleR')[2]) / 2 + .06; harness(g, z, True)
+ex('Spacewheel Split Squat', lunge.M + ' co.3', [dict(drop=.045, lean=3), dict(drop=.188, lean=8)], 5.6, TWICE, {**lunge.ON, 'fw': .066, **lunge.SPLIT, 'h': (-.128, -.15, .27), 'th': (.1, 1, .15), 'el': (.8, -1, -.1)}, arm='ik', af='c', root='high', gear=between, raised=lambda S: TOP + .001, camera=(1, .22, .6))

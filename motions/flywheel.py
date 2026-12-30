@@ -74,14 +74,14 @@ def triangle(z):
         g.move(0, .030, .030, HOOK, clip, end); g.move(1, .024, .005, STRAP_, end, lambda i: out); discs(g, lambda i: float(np.linalg.norm(end(i) - out)), c, True)
     return g_
 
-def harness(g):
-    """Belt, two short straps, a ring and the strap to the axle."""
-    out = platform(g); at = belt(g)
+def harness(g, z=.04, end_=False):
+    """Belt, two short straps, a ring and the strap to the axle. end_: the body looks along the deck."""
+    out = platform(g, z, end_); at = belt(g)
     hook = lambda i: (lambda p: p + unit(out - p) * .20)((at(i, 1) + at(i, -2)) / 2)
-    for j in (2, -3): g.move(1, .026, .006, WEB, lambda i, j=j: at(i, j), hook)
+    for j in ((1, -2) if end_ else (2, -3)): g.move(1, .026, .006, WEB, lambda i, j=j: at(i, j), hook)
     g.move(0, .034, .034, HOOK, hook, lambda i: hook(i) + unit(out - hook(i)) * .045)
     end = lambda i: hook(i) + unit(out - hook(i)) * .045
-    g.move(1, .024, .005, 0x6F757C, end, lambda i: out); discs(g, lambda i: float(np.linalg.norm(end(i) - out)))
+    g.move(1, .024, .005, STRAP_, end, lambda i: out); discs(g, lambda i: float(np.linalg.norm(end(i) - out)), z, end_)
 
 def straight_bar(g, more=.11):
     """A straight bar with a ring in its middle, on the strap."""

@@ -46,21 +46,33 @@ def spin(length):
         a += sign * abs(x) / SPOOL; out.append(a)
     return np.array(out)
 
-AXLE = TOP + .062      # height of the axle, just above the deck
-def platform(g, wide=1.02, deep=.62, z=.04):
-    """The deck, the mats, the axle in its bearings. Returns the place where the strap leaves the axle."""
-    g.box([0, TOP - .04, z], [wide, .07, deep], BLACK, .010)
+AXLE, WIDE, DEEP = TOP + .062, 1.02, .62      # height of the axle, just above the deck; length and depth of the deck
+def platform(g, z=.04, end=False):
+    """The deck, the mats, the axle in its bearings, the middle of the axle at z. end: the short side looks at the body and the disc
+    is at its side. Returns the place where the strap leaves the axle."""
+    P = (lambda x, y, d: [d, y, z + x]) if end else (lambda x, y, d: [x, y, z + d]); B = (lambda w, h, l: [l, h, w]) if end else (lambda w, h, l: [w, h, l])
+    g.box(P(0, TOP - .04, 0), B(WIDE, .07, DEEP), BLACK, .010)
     for s in (-1, 1):
-        g.box([s * .285, TOP - .004, z], [.41, .010, deep - .06], MATT, .004)
-        for q in (-1, 1): g.tube([s * (wide / 2 - .07), 0, z + q * (deep / 2 - .07)], [s * (wide / 2 - .07), TOP - .07, z + q * (deep / 2 - .07)], .024, STEEL)
-    for q in (-.17, deep / 2 - .05): g.box([0, TOP + .038, z + q], [.075, .082, .04], BLACK, .008)      # bearings
-    g.tube([0, AXLE, z - .19], [0, AXLE, z + deep / 2 + .05], .014); g.tube([0, AXLE, z - .05], [0, AXLE, z + .05], .026, STRAP_)
+        g.box(P(s * .285, TOP - .004, 0), B(.41, .010, DEEP - .06), MATT, .004)
+        for q in (-1, 1): g.tube(P(s * (WIDE / 2 - .07), 0, q * (DEEP / 2 - .07)), P(s * (WIDE / 2 - .07), TOP - .07, q * (DEEP / 2 - .07)), .024, STEEL)
+    for q in (-.17, DEEP / 2 - .05): g.box(P(0, TOP + .038, q), B(.075, .082, .04), BLACK, .008)      # bearings
+    g.tube(P(0, AXLE, -.19), P(0, AXLE, DEEP / 2 + .05), .014); g.tube(P(0, AXLE, -.05), P(0, AXLE, .05), .026, STRAP_)
     return V(0, AXLE + .026, z)
 
-def discs(g, length, deep=.62, z=.04):
+def discs(g, length, z=.04, end=False):
     from gym import places
-    c = V(0, AXLE, z + deep / 2 + .05); g.rigid.append('flywheel-disc')
-    g.ways.append(places([np.concatenate([rot(Z, np.degrees(x)), c[:, None]], 1) for x in spin(g.over(length))]))
+    c = V(DEEP / 2 + .05, AXLE, z) if end else V(0, AXLE, z + DEEP / 2 + .05); R0 = rot(Y, 90) if end else np.eye(3); g.rigid.append('flywheel-disc')
+    g.ways.append(places([np.concatenate([R0 @ rot(Z, np.degrees(x)), c[:, None]], 1) for x in spin(g.over(length))]))
+
+def triangle(z):
+    """Triangle handle on the strap, the short side of the deck at the feet. z: the middle of the axle from the hips, in metres(S)."""
+    def g_(g):
+        c = z(g.S); out = platform(g, c, True); g.mat(-.34, .40, .56); clip = lambda i: g.mid(i) + unit(out - g.mid(i)) * .13; end = lambda i: clip(i) + unit(out - clip(i)) * .045
+        for k in 'LR':
+            g.handle(k, .06)
+            for q in (-.056, .056): g.rod(clip, lambda i, k=k, q=q: g.grip(k, i) + g.across(k, i) * q, .006)
+        g.move(0, .030, .030, HOOK, clip, end); g.move(1, .024, .005, STRAP_, end, lambda i: out); discs(g, lambda i: float(np.linalg.norm(end(i) - out)), c, True)
+    return g_
 
 def harness(g):
     """Belt, two short straps, a ring and the strap to the axle."""

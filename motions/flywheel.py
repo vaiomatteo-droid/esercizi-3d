@@ -83,6 +83,12 @@ def harness(g):
     end = lambda i: hook(i) + unit(out - hook(i)) * .045
     g.move(1, .024, .005, 0x6F757C, end, lambda i: out); discs(g, lambda i: float(np.linalg.norm(end(i) - out)))
 
+def straight_bar(g, more=.11):
+    """A straight bar with a ring in its middle, on the strap."""
+    out = platform(g); g.bar(more, .0145); m = lambda i: g.mid(i); w = lambda i: unit(out - m(i)); end = lambda i: m(i) + w(i) * .105
+    g.rod(lambda i: m(i) - V(.022, 0, 0), lambda i: m(i) + V(.022, 0, 0), .023, DARK); g.move(1, .026, .008, WEB, m, lambda i: m(i) + w(i) * .06); g.move(0, .030, .030, HOOK, lambda i: m(i) + w(i) * .06, end)
+    g.move(1, .024, .005, STRAP_, end, lambda i: out); discs(g, lambda i: float(np.linalg.norm(end(i) - out)))
+
 if __name__ == '__main__':
     from rig import ROOT
     disc().save(ROOT / 'data/equipment', 'flywheel-disc')

@@ -128,6 +128,7 @@ def of(e):
     """The mistakes of an exercise, most common first."""
     s, i, set_ = e['spec'], e['id'], e['set']; m = s['modes']; arm = m.get('arm', m.get('armL', 'fk')); legs = m.get('leg', m.get('legL', 'plant')); has = lambda *w: any(x in i for x in w); base = s['base'] if isinstance(s['base'], dict) else {}
     lean = max([float(k.get('lean', base.get('lean', 0))) for k in s['keys']]); one = has('single-arm', 'single-leg', 'alternating', 'unilateral')
+    if set_ == 't_flywheel': return [knees(), tip(20), half('Squat is too shallow', 'hips', .52, 'side')]
     if set_ == 'a_squat':
         shallow = half('Squat is too shallow', 'hips', .52, 'side')
         if i == 'wall-sit': return [M('high', 'Sitting too high', 'hips', 'side', each(lambda k, x: k.update(hip=num(k['hip']) + V(0, .17, 0)))), tip(16, 'Back leaves the wall', 1.), knees(.27)]

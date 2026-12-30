@@ -27966,5 +27966,51 @@
   "frames": 57,
   "fps": 30,
   "set": "r_cardio"
+ },
+ {
+  "id": "spacewheel-squat",
+  "name": "Spacewheel Squat",
+  "muscles": [
+   {
+    "name": "Quads",
+    "share": 1.0
+   },
+   {
+    "name": "Glutes",
+    "share": 0.85
+   },
+   {
+    "name": "Adductors",
+    "share": 0.5
+   },
+   {
+    "name": "Hamstrings",
+    "share": 0.35
+   },
+   {
+    "name": "Core",
+    "share": 0.3
+   }
+  ],
+  "mistakes": [
+   {
+    "id": "knees",
+    "label": "Knees cave in",
+    "region": "knees"
+   },
+   {
+    "id": "lean",
+    "label": "Chest falls forward",
+    "region": "torso"
+   },
+   {
+    "id": "half",
+    "label": "Squat is too shallow",
+    "region": "hips"
+   }
+  ],
+  "frames": 168,
+  "fps": 30,
+  "set": "t_flywheel"
  }
 ]

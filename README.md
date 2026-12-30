@@ -1,6 +1,6 @@
 # Esercizi 3D
 
-680 esercizi in 3D, su corpo maschile e femminile, con esecuzione corretta ed errori comuni.
+681 esercizi in 3D, su corpo maschile e femminile, con esecuzione corretta ed errori comuni.
 
 Le animazioni sono scritte in codice (non sono riprese da persone reali): vanno controllate prima di usarle con un cliente. Non è un parere medico.
 

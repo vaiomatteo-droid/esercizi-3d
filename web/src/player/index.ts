@@ -89,9 +89,9 @@ export class ExercisePlayer {
     this.library = new Library(options.data.replace(/\/$/, ''))
     this.renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true })
     this.renderer.setPixelRatio(Math.min(2, devicePixelRatio))
-    this.setColors(options.accent ?? 0xff5a4e, options.background ?? null)
-    this.scene.add(new THREE.HemisphereLight(0xffffff, 0xb9c3cf, 1.5))
-    for (const [strength, ...at] of [[2.1, -2.5, 5, 3.5], [0.9, 2, 2, -3], [0.5, 1, 0, 2]]) {
+    this.setColors(options.accent ?? 0xe0271d, options.background ?? null)
+    this.scene.add(new THREE.HemisphereLight(0xffffff, 0x9ca6b4, 1.25))
+    for (const [strength, ...at] of [[2.6, -3, 4, 3], [1.6, 2.5, 2.5, -3], [0.35, 2, 0.5, 2]]) {
       const light = new THREE.DirectionalLight(0xffffff, strength)
       light.position.set(at[0], at[1], at[2])
       this.scene.add(light)
@@ -298,7 +298,7 @@ export class ExercisePlayer {
   }
 
   private skinMaterial(map: THREE.Texture) {
-    const material = new THREE.MeshStandardMaterial({ map, color: 0xcad5e1, roughness: 0.6, side: THREE.DoubleSide })
+    const material = new THREE.MeshStandardMaterial({ map, color: 0xc3cbd6, roughness: 0.52, side: THREE.DoubleSide })
     material.onBeforeCompile = (shader) => {
       for (const [name, uniform] of Object.entries(this.paint)) shader.uniforms['paint_' + name] = uniform
       shader.vertexShader = shader.vertexShader
@@ -313,7 +313,10 @@ export class ExercisePlayer {
           '#include <map_fragment>',
           `#include <map_fragment>
           float mark = smoothstep(0.0, 1.0, clamp(paint_bias + vPaint * paint_gain, 0.0, 1.0));
-          diffuseColor.rgb = mix(diffuseColor.rgb, paint_tint, paint_most * mark);`,
+          vec3 relief = pow(max(sampledDiffuseColor.rgb, vec3(0.0)), vec3(1.9));
+          diffuseColor.rgb = diffuse * relief;
+          vec3 inked = paint_tint * mix(vec3(0.5), vec3(1.15), relief);
+          diffuseColor.rgb = mix(diffuseColor.rgb, inked, min(1.0, paint_most * 1.18) * mark);`,
         )
     }
     return material
